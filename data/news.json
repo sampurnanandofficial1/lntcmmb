@@ -3,7 +3,7 @@
     "title": "2 stocks for Sagarmala 2.0. One has Rs 7,500 cr in port orders. The other is a Railway PSU",
     "desc": "See how these stocks could gain from Sagarmala 2.0’s port push, with key order books, financials and risks to track.",
     "src": "financialexpress",
-    "time": "15h ago",
+    "time": "23h ago",
     "link": "https://www.financialexpress.com/market/stock-insights/2-stocks-for-sagarmala-2-0-one-has-rs-7500-cr-in-port-orders-the-other-is-a-railway-psu/4408273/",
     "type": "highways",
     "fetchedAt": "2026-12-12T23:50:00+00:00",
@@ -16,7 +16,7 @@
     "time": "Recent",
     "link": "https://www.zerohedge.com/markets/futures-slide-nscale-cash-crunch-rekindles-ai-funding-fears-ahead-cpi",
     "type": "mining",
-    "fetchedAt": "2026-12-13T14:56:05.021827+00:00",
+    "fetchedAt": "2026-12-13T23:01:08.546239+00:00",
     "ageDays": 0
   },
   {
@@ -26,7 +26,7 @@
     "time": "Recent",
     "link": "https://www.businesstoday.in/mindrush-2026/video/where-will-india-inc-place-its-next-big-investment-bets-and-create-jobs-bestceoawards-572851-2026-12-12",
     "type": "highways",
-    "fetchedAt": "2026-12-13T14:56:05.021827+00:00",
+    "fetchedAt": "2026-12-13T23:01:08.546239+00:00",
     "ageDays": 0
   },
   {
@@ -36,7 +36,7 @@
     "time": "Recent",
     "link": "https://www.indiatoday.in/science/story/indias-inoxcva-delivers-largest-factory-built-fuel-tank-for-elon-musks-starship-super-heavy-3055762-2026-12-07",
     "type": "highways",
-    "fetchedAt": "2026-12-13T14:56:05.021827+00:00",
+    "fetchedAt": "2026-12-13T23:01:08.546239+00:00",
     "ageDays": 0
   },
   {
@@ -46,7 +46,7 @@
     "time": "Recent",
     "link": "https://economictimes.indiatimes.com/news/company/corporate-trends/amazon-smbhav-2026-zero-fees-textile-exports-push-and-ai-for-sellers/videoshow/136624037.cms",
     "type": "highways",
-    "fetchedAt": "2026-12-13T14:56:05.021827+00:00",
+    "fetchedAt": "2026-12-13T23:01:08.546239+00:00",
     "ageDays": 0
   },
   {
@@ -56,7 +56,7 @@
     "time": "Recent",
     "link": "https://dev.to/piyuzz/what-is-an-ai-call-center-how-ai-replaces-and-augments-agents-2664",
     "type": "highways",
-    "fetchedAt": "2026-12-13T14:56:05.021827+00:00",
+    "fetchedAt": "2026-12-13T23:01:08.546239+00:00",
     "ageDays": 0
   },
   {
@@ -66,7 +66,7 @@
     "time": "Recent",
     "link": "https://dev.to/piyuzz/what-is-an-ai-phone-call-how-ai-calling-works-3i03",
     "type": "highways",
-    "fetchedAt": "2026-12-13T14:56:05.021827+00:00",
+    "fetchedAt": "2026-12-13T23:01:08.546239+00:00",
     "ageDays": 0
   },
   {
@@ -76,18 +76,8 @@
     "time": "Recent",
     "link": "https://www.business-standard.com/companies/news/tata-projects-secures-4-000-cr-power-transmission-order-from-power-grid-126120700756_1.html",
     "type": "highways",
-    "fetchedAt": "2026-12-13T14:56:05.021827+00:00",
+    "fetchedAt": "2026-12-13T23:01:08.546239+00:00",
     "ageDays": 0
-  },
-  {
-    "title": "Sikkim Moves Closer to First Railway Connectivity as Sivok-Rangpo Project Achieves Final Tunnel Breakthrough - Metro Rail News",
-    "desc": "Sikkim Moves Closer to First Railway Connectivity as Sivok-Rangpo Project Achieves Final Tunnel Breakthrough    Metro Rail News",
-    "src": "Metro",
-    "time": "1d ago",
-    "link": "https://www.google.com/search?q=Sikkim%20Moves%20Closer%20to%20First%20Railway%20Connectivity%20as%20SivokRangpo%20Project%20Achieves%20Final%20Tu",
-    "type": "metro",
-    "fetchedAt": "2026-12-12T05:29:24+00:00",
-    "ageDays": 1
   },
   {
     "title": "UPSC CURRENT AFFAIRS – 12 DECEMBER 2026",
@@ -120,6 +110,16 @@
     "ageDays": 1
   },
   {
+    "title": "L&T Construction Gets Rs 2,048-Crore Job Orders - NDTV Profit",
+    "desc": "L&T Construction Gets Rs 2,048-Crore Job Orders    NDTV Profit",
+    "src": "L&T",
+    "time": "2d ago",
+    "link": "https://www.google.com/search?q=LT%20Construction%20Gets%20Rs%202048Crore%20Job%20Orders%20%20NDTV%20Profit",
+    "type": "corporate",
+    "fetchedAt": "2026-12-11T19:43:35+00:00",
+    "ageDays": 2
+  },
+  {
     "title": "MP Lays Foundation Stones for Upgradation of Two Rural Roads under PMGSY-III at Burmanalla and Guptapara - ANDAMAN SHEEKHA",
     "desc": "MP Lays Foundation Stones for Upgradation of Two Rural Roads under PMGSY-III at Burmanalla and Guptapara    ANDAMAN SHEEKHA",
     "src": "PMGSY",
@@ -127,16 +127,6 @@
     "link": "https://www.google.com/search?q=MP%20Lays%20Foundation%20Stones%20for%20Upgradation%20of%20Two%20Rural%20Roads%20under%20PMGSYIII%20at%20Burmanalla",
     "type": "highways",
     "fetchedAt": "2026-12-11T09:09:52+00:00",
-    "ageDays": 2
-  },
-  {
-    "title": "Highway Infrastructure secures ₹108.08 crore AUDA toll contract, order book rises to ₹1,518.67 crore - ET Infra",
-    "desc": "Highway Infrastructure secures ₹108.08 crore AUDA toll contract, order book rises to ₹1,518.67 crore    ET Infra",
-    "src": "Highway EPC",
-    "time": "2d ago",
-    "link": "https://www.google.com/search?q=Highway%20Infrastructure%20secures%2010808%20crore%20AUDA%20toll%20contract%20order%20book%20rises%20to%20151867%20c",
-    "type": "highways",
-    "fetchedAt": "2026-12-11T08:48:33+00:00",
     "ageDays": 2
   },
   {
@@ -150,46 +140,6 @@
     "ageDays": 3
   },
   {
-    "title": "NMDC to open new iron ore mines - Projects Today",
-    "desc": "NMDC to open new iron ore mines    Projects Today",
-    "src": "NMDC",
-    "time": "5d ago",
-    "link": "https://www.google.com/search?q=NMDC%20to%20open%20new%20iron%20ore%20mines%20%20Projects%20Today",
-    "type": "mining",
-    "fetchedAt": "2026-12-08T11:45:46+00:00",
-    "ageDays": 5
-  },
-  {
-    "title": "SCCL bags Sravanapalli coal block, Telangana’s data centre plan gets a boost - The New Indian Express",
-    "desc": "SCCL bags Sravanapalli coal block, Telangana’s data centre plan gets a boost    The New Indian Express",
-    "src": "SCCL",
-    "time": "5d ago",
-    "link": "https://www.google.com/search?q=SCCL%20bags%20Sravanapalli%20coal%20block%20Telanganas%20data%20centre%20plan%20gets%20a%20boost%20%20The%20New%20Indian",
-    "type": "mining",
-    "fetchedAt": "2026-12-08T02:07:21+00:00",
-    "ageDays": 5
-  },
-  {
-    "title": "Nuravi Group Secures Namchik East Coal Block, Expanding Its Presence In India’s Coal Sector - ANI News",
-    "desc": "Nuravi Group Secures Namchik East Coal Block, Expanding Its Presence In India’s Coal Sector    ANI News",
-    "src": "Coal Block",
-    "time": "5d ago",
-    "link": "https://www.google.com/search?q=Nuravi%20Group%20Secures%20Namchik%20East%20Coal%20Block%20Expanding%20Its%20Presence%20In%20Indias%20Coal%20Sector",
-    "type": "mining",
-    "fetchedAt": "2026-12-08T11:40:29+00:00",
-    "ageDays": 5
-  },
-  {
-    "title": "SCCL honours coal miner’s daughter for securing 55th rank in UPSC exam - Telangana Today",
-    "desc": "SCCL honours coal miner’s daughter for securing 55th rank in UPSC exam    Telangana Today",
-    "src": "SCCL",
-    "time": "6d ago",
-    "link": "https://www.google.com/search?q=SCCL%20honours%20coal%20miners%20daughter%20for%20securing%2055th%20rank%20in%20UPSC%20exam%20%20Telangana%20Today",
-    "type": "mining",
-    "fetchedAt": "2026-12-07T14:05:25+00:00",
-    "ageDays": 6
-  },
-  {
     "title": "MoRTH Approves 38 Road Projects Worth Rs. 6.13 bn in Ladakh - megaproject.com",
     "desc": "MoRTH Approves 38 Road Projects Worth Rs. 6.13 bn in Ladakh    megaproject.com",
     "src": "MoRTH",
@@ -198,26 +148,6 @@
     "type": "highways",
     "fetchedAt": "2026-12-05T08:00:00+00:00",
     "ageDays": 8
-  },
-  {
-    "title": "‘The first one matters so much’: India strives to complete first high speed line as Japanese partnership evolves - Railway Gazette International",
-    "desc": "‘The first one matters so much’: India strives to complete first high speed line as Japanese partnership evolves    Railway Gazette International",
-    "src": "IR",
-    "time": "8d ago",
-    "link": "https://www.google.com/search?q=The%20first%20one%20matters%20so%20much%20India%20strives%20to%20complete%20first%20high%20speed%20line%20as%20Japanese",
-    "type": "railways",
-    "fetchedAt": "2026-12-05T08:00:00+00:00",
-    "ageDays": 8
-  },
-  {
-    "title": "MMRDA mulls reworking delayed Charkop-Bandra-Mankhurd metro corridor - Projects Today",
-    "desc": "MMRDA mulls reworking delayed Charkop-Bandra-Mankhurd metro corridor    Projects Today",
-    "src": "Iron Ore",
-    "time": "9d ago",
-    "link": "https://www.google.com/search?q=MMRDA%20mulls%20reworking%20delayed%20CharkopBandraMankhurd%20metro%20corridor%20%20Projects%20Today",
-    "type": "mining",
-    "fetchedAt": "2026-12-04T05:25:33+00:00",
-    "ageDays": 9
   },
   {
     "title": "L&T wins up to ₹15,000 crore order from GRSE for two Indian Navy corvettes - ET Infra",
@@ -240,6 +170,16 @@
     "ageDays": 12
   },
   {
+    "title": "MoRTH Revises Highway Tender Rules to Screen Out Weak Contractors - GK Today",
+    "desc": "MoRTH Revises Highway Tender Rules to Screen Out Weak Contractors    GK Today",
+    "src": "MoRTH",
+    "time": "13d ago",
+    "link": "https://www.google.com/search?q=MoRTH%20Revises%20Highway%20Tender%20Rules%20to%20Screen%20Out%20Weak%20Contractors%20%20GK%20Today",
+    "type": "highways",
+    "fetchedAt": "2026-11-30T01:13:48+00:00",
+    "ageDays": 13
+  },
+  {
     "title": "BEML Bags ₹320 Crore Coal India Order For 190 Mining Dumpers - Autocar Professional",
     "desc": "BEML Bags ₹320 Crore Coal India Order For 190 Mining Dumpers    Autocar Professional",
     "src": "CIL",
@@ -258,16 +198,6 @@
     "type": "mining",
     "fetchedAt": "2026-11-30T04:45:26+00:00",
     "ageDays": 13
-  },
-  {
-    "title": "MEIL awards INR 1,038-crore Machilipatnam dredging contract to NMDC unit, eyes similar tie-up for VOC Port - PropNewsTime",
-    "desc": "MEIL awards INR 1,038-crore Machilipatnam dredging contract to NMDC unit, eyes similar tie-up for VOC Port    PropNewsTime",
-    "src": "Ports",
-    "time": "14d ago",
-    "link": "https://www.google.com/search?q=MEIL%20awards%20INR%201038crore%20Machilipatnam%20dredging%20contract%20to%20NMDC%20unit%20eyes%20similar%20tieup",
-    "type": "ports",
-    "fetchedAt": "2026-11-29T08:00:00+00:00",
-    "ageDays": 14
   },
   {
     "title": "New highway tender rules: How the Centre plans to weed out weak contractors - The Indian Express",
@@ -296,16 +226,6 @@
     "time": "16d ago",
     "link": "https://www.google.com/search?q=MoRTH%20Revises%20Model%20EPC%20Agreement%20For%20National%20Highway%20Projects%20%20Legal%20500",
     "type": "highways",
-    "fetchedAt": "2026-11-27T08:00:00+00:00",
-    "ageDays": 16
-  },
-  {
-    "title": "Rishikesh-Karnaprayag Rail Project: MEIL Completes Excavation of Both Main Tunnels Under Package 8 - Metro Rail News",
-    "desc": "Rishikesh-Karnaprayag Rail Project: MEIL Completes Excavation of Both Main Tunnels Under Package 8    Metro Rail News",
-    "src": "Metro",
-    "time": "16d ago",
-    "link": "https://www.google.com/search?q=RishikeshKarnaprayag%20Rail%20Project%20MEIL%20Completes%20Excavation%20of%20Both%20Main%20Tunnels%20Under%20Pac",
-    "type": "metro",
     "fetchedAt": "2026-11-27T08:00:00+00:00",
     "ageDays": 16
   },
@@ -360,16 +280,6 @@
     "ageDays": 18
   },
   {
-    "title": "UAE’s NMDC Wins $112 Million Machilipatnam Port Dredging Contract in India - DredgeWire",
-    "desc": "UAE’s NMDC Wins $112 Million Machilipatnam Port Dredging Contract in India    DredgeWire",
-    "src": "Ports",
-    "time": "19d ago",
-    "link": "https://www.google.com/search?q=UAEs%20NMDC%20Wins%20112%20Million%20Machilipatnam%20Port%20Dredging%20Contract%20in%20India%20%20DredgeWire",
-    "type": "ports",
-    "fetchedAt": "2026-11-24T08:00:00+00:00",
-    "ageDays": 19
-  },
-  {
     "title": "Ashoka Buildcon Rises 7% on ₹4,200 Crore NHAI and Metro Projects - Kotak Neo",
     "desc": "Ashoka Buildcon Rises 7% on ₹4,200 Crore NHAI and Metro Projects    Kotak Neo",
     "src": "NHAI",
@@ -378,36 +288,6 @@
     "type": "highways",
     "fetchedAt": "2026-11-23T08:00:00+00:00",
     "ageDays": 20
-  },
-  {
-    "title": "Ashoka Buildcon Named Lowest Bidder For ₹2,758.31 Cr Jaipur Metro Projects - Sahi",
-    "desc": "Ashoka Buildcon Named Lowest Bidder For ₹2,758.31 Cr Jaipur Metro Projects    Sahi",
-    "src": "Highway EPC",
-    "time": "20d ago",
-    "link": "https://www.google.com/search?q=Ashoka%20Buildcon%20Named%20Lowest%20Bidder%20For%20275831%20Cr%20Jaipur%20Metro%20Projects%20%20Sahi",
-    "type": "highways",
-    "fetchedAt": "2026-11-23T00:35:52+00:00",
-    "ageDays": 20
-  },
-  {
-    "title": "MEIL, NMDC unit tie-up for Machilipatnam and VOC port outer harbour dredging works - ET Infra",
-    "desc": "MEIL, NMDC unit tie-up for Machilipatnam and VOC port outer harbour dredging works    ET Infra",
-    "src": "Ports",
-    "time": "21d ago",
-    "link": "https://www.google.com/search?q=MEIL%20NMDC%20unit%20tieup%20for%20Machilipatnam%20and%20VOC%20port%20outer%20harbour%20dredging%20works%20%20ET%20Infra",
-    "type": "ports",
-    "fetchedAt": "2026-11-22T08:00:00+00:00",
-    "ageDays": 21
-  },
-  {
-    "title": "Ashoka Buildcon bags ₹1,465 crore NHAI order for expressway work - scanx.trade",
-    "desc": "Ashoka Buildcon bags ₹1,465 crore NHAI order for expressway work    scanx.trade",
-    "src": "Highway EPC",
-    "time": "22d ago",
-    "link": "https://www.google.com/search?q=Ashoka%20Buildcon%20bags%201465%20crore%20NHAI%20order%20for%20expressway%20work%20%20scanxtrade",
-    "type": "highways",
-    "fetchedAt": "2026-11-20T21:10:27+00:00",
-    "ageDays": 22
   },
   {
     "title": "KNR Constructions Targets ₹4,000–5,000 Crore New Orders With ₹16,355 Crore Order Book - Sahi",
@@ -440,16 +320,6 @@
     "ageDays": 25
   },
   {
-    "title": "Ashoka Buildcon shares gain up to 10% after winning NHAI project worth ₹1,465 crore - CNBC TV18",
-    "desc": "Ashoka Buildcon shares gain up to 10% after winning NHAI project worth ₹1,465 crore    CNBC TV18",
-    "src": "Highway EPC",
-    "time": "25d ago",
-    "link": "https://www.google.com/search?q=Ashoka%20Buildcon%20shares%20gain%20up%20to%2010%20after%20winning%20NHAI%20project%20worth%201465%20crore%20%20CNBC%20TV1",
-    "type": "highways",
-    "fetchedAt": "2026-11-18T08:00:00+00:00",
-    "ageDays": 25
-  },
-  {
     "title": "RMC Switchgears Reports Nearly Fourfold Rise in Q2 FY27 Net Profit",
     "desc": "Jaipur (Rajasthan) [India], November 18: RMC Switchgears Limited (“RMC” or “the Company”), a Jaipur-based power infrastructure, engineering and EPC solutions company, has announced",
     "src": "The Tribune",
@@ -458,6 +328,16 @@
     "type": "highways",
     "fetchedAt": "2026-11-18T11:47:52+00:00",
     "ageDays": 25
+  },
+  {
+    "title": "Ashoka Buildcon Declared L1 for ₹1,465 Crore NHAI EPC Project for Vadodara-Mumbai Expressway Package VIII - EquityBulls",
+    "desc": "Ashoka Buildcon Declared L1 for ₹1,465 Crore NHAI EPC Project for Vadodara-Mumbai Expressway Package VIII    EquityBulls",
+    "src": "NHAI EPC",
+    "time": "26d ago",
+    "link": "https://www.google.com/search?q=Ashoka%20Buildcon%20Declared%20L1%20for%201465%20Crore%20NHAI%20EPC%20Project%20for%20VadodaraMumbai%20Expressway",
+    "type": "highways",
+    "fetchedAt": "2026-11-17T08:00:00+00:00",
+    "ageDays": 26
   },
   {
     "title": "Current Infraprojects Limited Reports Strong H1 FY27 Performance with Rs 53.60 Cr Total Income & Rs 5.01 Cr PAT",
@@ -490,13 +370,73 @@
     "ageDays": 27
   },
   {
-    "title": "Captive and commercial mines take 20.2% coal share - Multibagg AI",
-    "desc": "Captive and commercial mines take 20.2% coal share    Multibagg AI",
-    "src": "Coal Block",
-    "time": "28d ago",
-    "link": "https://www.google.com/search?q=Captive%20and%20commercial%20mines%20take%20202%20coal%20share%20%20Multibagg%20AI",
+    "title": "Caliber Mining and Logistics Limited market rises 69% by FY30 - Multibagg AI",
+    "desc": "Caliber Mining and Logistics Limited market rises 69% by FY30    Multibagg AI",
+    "src": "CIL",
+    "time": "29d ago",
+    "link": "https://www.google.com/search?q=Caliber%20Mining%20and%20Logistics%20Limited%20market%20rises%2069%20by%20FY30%20%20Multibagg%20AI",
     "type": "mining",
-    "fetchedAt": "2026-11-15T08:00:00+00:00",
-    "ageDays": 28
+    "fetchedAt": "2026-11-14T10:58:36+00:00",
+    "ageDays": 29
+  },
+  {
+    "title": "JSW Infrastructure Secures Rs 60 Crore Contract for Gati Shakti Cargo Terminal at New Shambhu Station - Kalkine Media",
+    "desc": "JSW Infrastructure Secures Rs 60 Crore Contract for Gati Shakti Cargo Terminal at New Shambhu Station    Kalkine Media",
+    "src": "DFCCIL",
+    "time": "30d ago",
+    "link": "https://www.google.com/search?q=JSW%20Infrastructure%20Secures%20Rs%2060%20Crore%20Contract%20for%20Gati%20Shakti%20Cargo%20Terminal%20at%20New%20Sham",
+    "type": "railways",
+    "fetchedAt": "2026-11-13T08:00:00+00:00",
+    "ageDays": 30
+  },
+  {
+    "title": "Brahmaputra Infrastructure Limited wins Rs 16.06 crore NHAI award - Multibagg AI",
+    "desc": "Brahmaputra Infrastructure Limited wins Rs 16.06 crore NHAI award    Multibagg AI",
+    "src": "Infra 2026",
+    "time": "37d ago",
+    "link": "https://www.google.com/search?q=Brahmaputra%20Infrastructure%20Limited%20wins%20Rs%201606%20crore%20NHAI%20award%20%20Multibagg%20AI",
+    "type": "highways",
+    "fetchedAt": "2026-11-06T05:30:31+00:00",
+    "ageDays": 37
+  },
+  {
+    "title": "Tender floated for construction of Nagod-Satna branch canal - Projects Today",
+    "desc": "Tender floated for construction of Nagod-Satna branch canal    Projects Today",
+    "src": "Irrigation",
+    "time": "39d ago",
+    "link": "https://www.google.com/search?q=Tender%20floated%20for%20construction%20of%20NagodSatna%20branch%20canal%20%20Projects%20Today",
+    "type": "irrigation",
+    "fetchedAt": "2026-11-04T04:42:57+00:00",
+    "ageDays": 39
+  },
+  {
+    "title": "Highway Infrastructure shares jump 62% in a month. Here's why - India Today",
+    "desc": "Highway Infrastructure shares jump 62% in a month. Here's why    India Today",
+    "src": "Infra Order",
+    "time": "39d ago",
+    "link": "https://www.google.com/search?q=Highway%20Infrastructure%20shares%20jump%2062%20in%20a%20month%20Heres%20why%20%20India%20Today",
+    "type": "corporate",
+    "fetchedAt": "2026-11-04T08:00:00+00:00",
+    "ageDays": 39
+  },
+  {
+    "title": "Highway Infrastructure Limited wins its biggest-ever civil construction contract worth Rs. 198.31 crore from CPWD; order book surges to Rs. 1,776.19 crore - ANI News",
+    "desc": "Highway Infrastructure Limited wins its biggest-ever civil construction contract worth Rs. 198.31 crore from CPWD; order book surges to Rs. 1,776.19 crore    ANI News",
+    "src": "Infra Order",
+    "time": "39d ago",
+    "link": "https://www.google.com/search?q=Highway%20Infrastructure%20Limited%20wins%20its%20biggestever%20civil%20construction%20contract%20worth%20Rs%201",
+    "type": "corporate",
+    "fetchedAt": "2026-11-04T08:00:00+00:00",
+    "ageDays": 39
+  },
+  {
+    "title": "Coal India's October coal output rises 19.3% to 67.2 million tonnes - Business Standard",
+    "desc": "Coal India's October coal output rises 19.3% to 67.2 million tonnes    Business Standard",
+    "src": "CIL Subs",
+    "time": "42d ago",
+    "link": "https://www.google.com/search?q=Coal%20Indias%20October%20coal%20output%20rises%20193%20to%20672%20million%20tonnes%20%20Business%20Standard",
+    "type": "mining",
+    "fetchedAt": "2026-11-01T07:00:00+00:00",
+    "ageDays": 42
   }
 ]
