@@ -1,22 +1,42 @@
 [
   {
-    "title": "Seven bidders to complete remaining work on Bengaluru-Chennai Expressway in Tamil Nadu",
-    "desc": "NHAI has invited bids for executing the remaining work under the Engineering, Procurement and Construction (EPC) mode at an estimated cost of Rs 618 crore. The contractor will be g",
-    "src": "dtnext",
-    "time": "15h ago",
-    "link": "https://www.dtnext.in/news/tamilnadu/seven-bidders-to-complete-remaining-work-on-bengaluru-chennai-expressway-in-tamil-nadu",
+    "title": "NHAI terminates highway deal with Reliance Infra",
+    "desc": "NHAI ends Reliance Infrastructure’s 59.66-km NH-2 six-laning contract in Jharkhand over delays past November 2021 and 37 quality gaps.",
+    "src": "financialexpress",
+    "time": "13h ago",
+    "link": "https://www.financialexpress.com/business/infrastructure/nhai-terminates-highway-deal-with-reliance-infra/4413453/",
     "type": "highways",
-    "fetchedAt": "2026-12-17T02:32:38+00:00",
+    "fetchedAt": "2026-12-17T17:06:19+00:00",
     "ageDays": 0
   },
   {
-    "title": "A M Naik Dies At 84: How A Junior Engineer Earning Rs 670 Built L&T Into A Global Engineering Powerhouse",
-    "desc": "AM Naik joined L&T as a junior engineer in 1965, earning Rs 670 a month, and eventually rose to become its chairman and managing director.",
-    "src": "news18",
-    "time": "15h ago",
-    "link": "https://www.news18.com/business/economy/a-m-naik-dies-at-84-how-a-junior-engineer-earning-rs-670-built-lt-into-a-global-engineering-powerhouse-10470847.html",
+    "title": "Bengal mine blast: Will probe tendering process, says CM Suvendu Adhikari",
+    "desc": "West Bengal Chief Minister Suvendu Adhikari said authorities will probe mine tendering after rescue operations at the site conclude. Lookout notices target Innovative Mining Projec",
+    "src": "economictimes_indiatimes",
+    "time": "18h ago",
+    "link": "https://economictimes.indiatimes.com/news/india/bengal-mine-blast-will-probe-tendering-process-says-cm-suvendu-adhikari/articleshow/136831169.cms",
+    "type": "mining",
+    "fetchedAt": "2026-12-17T12:54:33+00:00",
+    "ageDays": 0
+  },
+  {
+    "title": "IRCON International Shares Skyrocket 9% on Rs 21,296 Crore Order Book",
+    "desc": "Shares of IRCON International Ltd staged a recovery on Thursday, December 17, 2026, rising 9% despite opening on a weak note. The stock witnessed considerable intraday volatility, ",
+    "src": "equitypandit",
+    "time": "20h ago",
+    "link": "https://www.equitypandit.com/ircon-international-shares-skyrocket-9-on-rs-21296-crore-order-book/",
     "type": "highways",
-    "fetchedAt": "2026-12-17T02:48:35+00:00",
+    "fetchedAt": "2026-12-17T10:08:00+00:00",
+    "ageDays": 0
+  },
+  {
+    "title": "Death toll rises to 42 from India coal mine blast",
+    "desc": "The Indian government has confirmed another six bodies have been recovered after a coal mine blast on Sunday.",
+    "src": "Staff Writers Reuters Premium",
+    "time": "Recent",
+    "link": "https://thewest.com.au/news/disaster-and-emergency/death-toll-rises-to-42-from-india-coal-mine-blast-c-23318017",
+    "type": "mining",
+    "fetchedAt": "2026-12-18T07:04:09.362922+00:00",
     "ageDays": 0
   },
   {
@@ -26,7 +46,7 @@
     "time": "Recent",
     "link": "https://thewest.com.au/news/disaster-and-emergency/india-coal-mine-blast-toll-rises-to-33-dozens-trapped-c-23313544",
     "type": "mining",
-    "fetchedAt": "2026-12-17T18:31:51.031183+00:00",
+    "fetchedAt": "2026-12-18T07:04:09.362922+00:00",
     "ageDays": 0
   },
   {
@@ -36,7 +56,7 @@
     "time": "Recent",
     "link": "https://thewest.com.au/news/natural-disasters/forty-trapped-one-dead-after-india-coal-mine-blast-c-23295886",
     "type": "mining",
-    "fetchedAt": "2026-12-17T18:31:51.031183+00:00",
+    "fetchedAt": "2026-12-18T07:04:09.362922+00:00",
     "ageDays": 0
   },
   {
@@ -46,7 +66,7 @@
     "time": "Recent",
     "link": "https://thewest.com.au/news/disaster-and-emergency/australian-team-to-join-indian-coal-mine-rescue-effort-c-23304312",
     "type": "mining",
-    "fetchedAt": "2026-12-17T18:31:51.031183+00:00",
+    "fetchedAt": "2026-12-18T07:04:09.362922+00:00",
     "ageDays": 0
   },
   {
@@ -56,7 +76,7 @@
     "time": "Recent",
     "link": "https://www.channelnewsasia.com/business/nvidia-invests-24-million-in-ai-infrastructure-unit-indias-lt-6715476",
     "type": "highways",
-    "fetchedAt": "2026-12-17T18:31:51.031183+00:00",
+    "fetchedAt": "2026-12-18T07:04:09.362922+00:00",
     "ageDays": 0
   },
   {
@@ -66,7 +86,7 @@
     "time": "Recent",
     "link": "https://thenextweb.com/news/black-box-500m-us-data-centre",
     "type": "highways",
-    "fetchedAt": "2026-12-17T18:31:51.031183+00:00",
+    "fetchedAt": "2026-12-18T07:04:09.362922+00:00",
     "ageDays": 0
   },
   {
@@ -76,7 +96,7 @@
     "time": "Recent",
     "link": "https://www.businesstoday.in/mindrush-2026/video/where-will-india-inc-place-its-next-big-investment-bets-and-create-jobs-bestceoawards-572851-2026-12-12",
     "type": "highways",
-    "fetchedAt": "2026-12-17T18:31:51.031183+00:00",
+    "fetchedAt": "2026-12-18T07:04:09.362922+00:00",
     "ageDays": 0
   },
   {
@@ -86,7 +106,7 @@
     "time": "Recent",
     "link": "https://economictimes.indiatimes.com/industry/energy/power/kalpataru-projects-and-lmg-win-rs-2534-crore-orders-across-power-and-buildings-sectors/articleshow/136748743.cms",
     "type": "highways",
-    "fetchedAt": "2026-12-17T18:31:51.031183+00:00",
+    "fetchedAt": "2026-12-18T07:04:09.362922+00:00",
     "ageDays": 0
   },
   {
@@ -96,7 +116,7 @@
     "time": "Recent",
     "link": "https://www.zerohedge.com/markets/futures-rise-after-oracle-beat-masks-24-billion-cash-bonfire-nvidia-halts-china-shipments",
     "type": "highways",
-    "fetchedAt": "2026-12-17T18:31:51.031183+00:00",
+    "fetchedAt": "2026-12-18T07:04:09.362922+00:00",
     "ageDays": 0
   },
   {
@@ -106,7 +126,7 @@
     "time": "Recent",
     "link": "https://www.zerohedge.com/markets/nasdaq-futures-flip-red-washington-comes-nvidias-china-licenses-dollar-hits-2026-high-ahead",
     "type": "highways",
-    "fetchedAt": "2026-12-17T18:31:51.031183+00:00",
+    "fetchedAt": "2026-12-18T07:04:09.362922+00:00",
     "ageDays": 0
   },
   {
@@ -116,7 +136,7 @@
     "time": "Recent",
     "link": "https://www.chinamoneynetwork.com/2026/12/14/china-and-asias-ai-trade-face-a-reckoning-as-governments-seek-stability",
     "type": "highways",
-    "fetchedAt": "2026-12-17T18:31:51.031183+00:00",
+    "fetchedAt": "2026-12-18T07:04:09.362922+00:00",
     "ageDays": 0
   },
   {
@@ -126,7 +146,7 @@
     "time": "Recent",
     "link": "https://www.chinamoneynetwork.com/2026/12/14/china-and-asia-move-to-steady-a-faltering-ai-trade",
     "type": "highways",
-    "fetchedAt": "2026-12-17T18:31:51.031183+00:00",
+    "fetchedAt": "2026-12-18T07:04:09.362922+00:00",
     "ageDays": 0
   },
   {
@@ -136,7 +156,7 @@
     "time": "Recent",
     "link": "https://www.chinamoneynetwork.com/2026/12/14/china-and-asia-confront-doubts-over-the-ai-trade",
     "type": "highways",
-    "fetchedAt": "2026-12-17T18:31:51.031183+00:00",
+    "fetchedAt": "2026-12-18T07:04:09.362922+00:00",
     "ageDays": 0
   },
   {
@@ -146,7 +166,7 @@
     "time": "Recent",
     "link": "https://www.livemint.com/money/uidai-moves-to-shield-aadhaar-authentication-from-future-quantum-cyberattacks-sets-jan-15-deadline-what-did-it-say-11797330160868.html",
     "type": "highways",
-    "fetchedAt": "2026-12-17T18:31:51.031183+00:00",
+    "fetchedAt": "2026-12-18T07:04:09.362922+00:00",
     "ageDays": 0
   },
   {
@@ -156,18 +176,8 @@
     "time": "Recent",
     "link": "https://www.thehindubusinessline.com/economy/logistics/delivering-joy-and-jobs/article71811701.ece",
     "type": "highways",
-    "fetchedAt": "2026-12-17T18:31:51.031183+00:00",
+    "fetchedAt": "2026-12-18T07:04:09.362922+00:00",
     "ageDays": 0
-  },
-  {
-    "title": "Sical Logistics secures ₹115 crore coal handling contract at Odisha’s Bharatpur mine - Maritime Gateway",
-    "desc": "Sical Logistics secures ₹115 crore coal handling contract at Odisha’s Bharatpur mine    Maritime Gateway",
-    "src": "CIL",
-    "time": "1d ago",
-    "link": "https://www.google.com/search?q=Sical%20Logistics%20secures%20115%20crore%20coal%20handling%20contract%20at%20Odishas%20Bharatpur%20mine%20%20Mariti",
-    "type": "mining",
-    "fetchedAt": "2026-12-16T00:38:00+00:00",
-    "ageDays": 1
   },
   {
     "title": "53-day-old firm won bid: Mine blast puts ECL's lease, safety practices under lens - India Today",
@@ -187,6 +197,26 @@
     "link": "https://www.google.com/search?q=RVNL%20Wins%2075807%20Crore%20NMDC%20Contract%20for%20Railway%20Siding%20%20scanxtrade",
     "type": "mining",
     "fetchedAt": "2026-12-16T17:59:33+00:00",
+    "ageDays": 1
+  },
+  {
+    "title": "Seven bidders to complete remaining work on Bengaluru-Chennai Expressway in Tamil Nadu",
+    "desc": "NHAI has invited bids for executing the remaining work under the Engineering, Procurement and Construction (EPC) mode at an estimated cost of Rs 618 crore. The contractor will be g",
+    "src": "dtnext",
+    "time": "1d ago",
+    "link": "https://www.dtnext.in/news/tamilnadu/seven-bidders-to-complete-remaining-work-on-bengaluru-chennai-expressway-in-tamil-nadu",
+    "type": "highways",
+    "fetchedAt": "2026-12-17T02:32:38+00:00",
+    "ageDays": 1
+  },
+  {
+    "title": "A M Naik Dies At 84: How A Junior Engineer Earning Rs 670 Built L&T Into A Global Engineering Powerhouse",
+    "desc": "AM Naik joined L&T as a junior engineer in 1965, earning Rs 670 a month, and eventually rose to become its chairman and managing director.",
+    "src": "news18",
+    "time": "1d ago",
+    "link": "https://www.news18.com/business/economy/a-m-naik-dies-at-84-how-a-junior-engineer-earning-rs-670-built-lt-into-a-global-engineering-powerhouse-10470847.html",
+    "type": "highways",
+    "fetchedAt": "2026-12-17T02:48:35+00:00",
     "ageDays": 1
   },
   {
@@ -220,26 +250,6 @@
     "ageDays": 1
   },
   {
-    "title": "Beyond EVs: 4 Indian stocks that could benefit from the battery storage boom in 2027",
-    "desc": "India's battery storage market is gaining momentum, creating opportunities beyond electric vehicles. Pace Digitek, Amara Raja, Exide Industries and JSW Energy could benefit from ri",
-    "src": "economictimes_indiatimes",
-    "time": "1d ago",
-    "link": "https://economictimes.indiatimes.com/markets/stocks/news/beyond-evs-4-indian-stocks-that-could-benefit-from-the-battery-storage-boom-in-2027/articleshow/136779968.cms",
-    "type": "highways",
-    "fetchedAt": "2026-12-16T06:28:56+00:00",
-    "ageDays": 1
-  },
-  {
-    "title": "2 industrial stocks keep factories running. Motilal Oswal sees 48.7% upside in one",
-    "desc": "India’s industrial utility businesses are revealing contrasting economics: one reported a 35.6% EBITDA margin, while another recorded 54.72% growth in EBITDA per tonne.",
-    "src": "financialexpress",
-    "time": "1d ago",
-    "link": "https://www.financialexpress.com/market/stock-insights/2-industrial-stocks-keep-factories-running-motilal-oswal-sees-48-7-upside-in-one/4410676/",
-    "type": "highways",
-    "fetchedAt": "2026-12-15T23:40:00+00:00",
-    "ageDays": 1
-  },
-  {
     "title": "A M Naik, The Man Who Made L&T A Household Name, Dies Aged 84",
     "desc": "L&T's chairman emeritus A M Naik was a veteran industry leader and widely credited for building L&T into India's largest engineering, procurement, and construction (EPC) and infras",
     "src": "NDTV Profit",
@@ -248,6 +258,16 @@
     "type": "highways",
     "fetchedAt": "2026-12-16T14:13:08+00:00",
     "ageDays": 1
+  },
+  {
+    "title": "Sical Logistics secures ₹115 crore coal handling contract at Odisha’s Bharatpur mine - Maritime Gateway",
+    "desc": "Sical Logistics secures ₹115 crore coal handling contract at Odisha’s Bharatpur mine    Maritime Gateway",
+    "src": "CIL",
+    "time": "2d ago",
+    "link": "https://www.google.com/search?q=Sical%20Logistics%20secures%20115%20crore%20coal%20handling%20contract%20at%20Odishas%20Bharatpur%20mine%20%20Mariti",
+    "type": "mining",
+    "fetchedAt": "2026-12-16T00:38:00+00:00",
+    "ageDays": 2
   },
   {
     "title": "Dhanbad MP Alleges Safety Violations After Chinakuri Coal Mine Accident, Demands Probe - ETV Bharat",
@@ -263,31 +283,21 @@
     "title": "ECL Tragedy: BKB Transport Gets the Contract, a Company That Did Not Even Exist Takes It Over! - Indian PSU",
     "desc": "ECL Tragedy: BKB Transport Gets the Contract, a Company That Did Not Even Exist Takes It Over!    Indian PSU",
     "src": "CIL",
-    "time": "2d ago",
+    "time": "3d ago",
     "link": "https://www.google.com/search?q=ECL%20Tragedy%20BKB%20Transport%20Gets%20the%20Contract%20a%20Company%20That%20Did%20Not%20Even%20Exist%20Takes%20It%20Ove",
     "type": "mining",
     "fetchedAt": "2026-12-15T01:18:59+00:00",
-    "ageDays": 2
+    "ageDays": 3
   },
   {
     "title": "ECL Mine Tragedy Calls for CBI Probe; Roles of Then Coal India Chairman and ECL Chief Must Face Scrutiny - Indian PSU",
     "desc": "ECL Mine Tragedy Calls for CBI Probe; Roles of Then Coal India Chairman and ECL Chief Must Face Scrutiny    Indian PSU",
     "src": "CIL",
-    "time": "2d ago",
+    "time": "3d ago",
     "link": "https://www.google.com/search?q=ECL%20Mine%20Tragedy%20Calls%20for%20CBI%20Probe%20Roles%20of%20Then%20Coal%20India%20Chairman%20and%20ECL%20Chief%20Must",
     "type": "mining",
     "fetchedAt": "2026-12-15T01:49:11+00:00",
-    "ageDays": 2
-  },
-  {
-    "title": "NMDC Recruitment 2026, Notifications, Eligibility & Dates - PW",
-    "desc": "NMDC Recruitment 2026, Notifications, Eligibility & Dates    PW",
-    "src": "NMDC",
-    "time": "2d ago",
-    "link": "https://www.google.com/search?q=NMDC%20Recruitment%202026%20Notifications%20Eligibility%20%20Dates%20%20PW",
-    "type": "mining",
-    "fetchedAt": "2026-12-15T06:06:38+00:00",
-    "ageDays": 2
+    "ageDays": 3
   },
   {
     "title": "Centre Aids West Bengal Rescue After Asansol Coal Mine Blast - Utkarsh Classes",
@@ -300,14 +310,14 @@
     "ageDays": 3
   },
   {
-    "title": "L&T Construction Gets Rs 2,048-Crore Job Orders - NDTV Profit",
-    "desc": "L&T Construction Gets Rs 2,048-Crore Job Orders    NDTV Profit",
-    "src": "L&T",
-    "time": "5d ago",
-    "link": "https://www.google.com/search?q=LT%20Construction%20Gets%20Rs%202048Crore%20Job%20Orders%20%20NDTV%20Profit",
-    "type": "corporate",
-    "fetchedAt": "2026-12-11T19:43:35+00:00",
-    "ageDays": 5
+    "title": "NMDC Recruitment 2026, Notifications, Eligibility & Dates - PW",
+    "desc": "NMDC Recruitment 2026, Notifications, Eligibility & Dates    PW",
+    "src": "NMDC",
+    "time": "3d ago",
+    "link": "https://www.google.com/search?q=NMDC%20Recruitment%202026%20Notifications%20Eligibility%20%20Dates%20%20PW",
+    "type": "mining",
+    "fetchedAt": "2026-12-15T06:06:38+00:00",
+    "ageDays": 3
   },
   {
     "title": "Highway Infrastructure secures ₹108.08 crore AUDA toll contract, order book rises to ₹1,518.67 crore - ET Infra",
@@ -318,6 +328,26 @@
     "type": "highways",
     "fetchedAt": "2026-12-12T07:54:46+00:00",
     "ageDays": 5
+  },
+  {
+    "title": "2 metro tunnel stocks. One has a Rs 43,837 cr order book. The other trades at 7.9x earnings - The Financial Express",
+    "desc": "2 metro tunnel stocks. One has a Rs 43,837 cr order book. The other trades at 7.9x earnings    The Financial Express",
+    "src": "Metro",
+    "time": "6d ago",
+    "link": "https://www.google.com/search?q=2%20metro%20tunnel%20stocks%20One%20has%20a%20Rs%2043837%20cr%20order%20book%20The%20other%20trades%20at%2079x%20earnings%20%20T",
+    "type": "metro",
+    "fetchedAt": "2026-12-11T23:55:00+00:00",
+    "ageDays": 6
+  },
+  {
+    "title": "L&T Construction Gets Rs 2,048-Crore Job Orders - NDTV Profit",
+    "desc": "L&T Construction Gets Rs 2,048-Crore Job Orders    NDTV Profit",
+    "src": "L&T",
+    "time": "6d ago",
+    "link": "https://www.google.com/search?q=LT%20Construction%20Gets%20Rs%202048Crore%20Job%20Orders%20%20NDTV%20Profit",
+    "type": "corporate",
+    "fetchedAt": "2026-12-11T19:43:35+00:00",
+    "ageDays": 6
   },
   {
     "title": "Stock Market: This Smallcap Stock Gets Rs 133-Crore NHAI Order. Do You Own? - NDTV",
@@ -356,6 +386,16 @@
     "time": "9d ago",
     "link": "https://www.google.com/search?q=Nuravi%20Group%20Secures%20Namchik%20East%20Coal%20Block%20Expanding%20Its%20Presence%20In%20Indias%20Coal%20Sector",
     "type": "mining",
+    "fetchedAt": "2026-12-08T08:00:00+00:00",
+    "ageDays": 9
+  },
+  {
+    "title": "L&T secures two major residential projects worth ₹1,000 to ₹2,000 crore in Mumbai Metropolitan Region - The Economic Times",
+    "desc": "L&T secures two major residential projects worth ₹1,000 to ₹2,000 crore in Mumbai Metropolitan Region    The Economic Times",
+    "src": "L&T",
+    "time": "9d ago",
+    "link": "https://www.google.com/search?q=LT%20secures%20two%20major%20residential%20projects%20worth%201000%20to%202000%20crore%20in%20Mumbai%20Metropolitan",
+    "type": "corporate",
     "fetchedAt": "2026-12-08T08:00:00+00:00",
     "ageDays": 9
   },
@@ -423,20 +463,10 @@
     "title": "BEML Bags ₹320 Crore Coal India Order For 190 Mining Dumpers - Autocar Professional",
     "desc": "BEML Bags ₹320 Crore Coal India Order For 190 Mining Dumpers    Autocar Professional",
     "src": "CIL",
-    "time": "17d ago",
+    "time": "18d ago",
     "link": "https://www.google.com/search?q=BEML%20Bags%20320%20Crore%20Coal%20India%20Order%20For%20190%20Mining%20Dumpers%20%20Autocar%20Professional",
     "type": "mining",
-    "fetchedAt": "2026-11-30T08:00:00+00:00",
-    "ageDays": 17
-  },
-  {
-    "title": "MoRTH proposes stricter tender conditions for EPC highway contracts - Decode Civils",
-    "desc": "MoRTH proposes stricter tender conditions for EPC highway contracts    Decode Civils",
-    "src": "MoRTH",
-    "time": "18d ago",
-    "link": "https://www.google.com/search?q=MoRTH%20proposes%20stricter%20tender%20conditions%20for%20EPC%20highway%20contracts%20%20Decode%20Civils",
-    "type": "highways",
-    "fetchedAt": "2026-11-29T01:30:04+00:00",
+    "fetchedAt": "2026-11-30T05:55:26+00:00",
     "ageDays": 18
   },
   {
@@ -450,53 +480,23 @@
     "ageDays": 18
   },
   {
-    "title": "MoRTH Revises Model EPC Agreement For National Highway Projects - Legal 500",
-    "desc": "MoRTH Revises Model EPC Agreement For National Highway Projects    Legal 500",
+    "title": "Western Railway Floats ₹764.10 Cr EPC Tender for 22.23-km Double Line Linking Vadhavan Port with New Palghar - Metro Rail News",
+    "desc": "Western Railway Floats ₹764.10 Cr EPC Tender for 22.23-km Double Line Linking Vadhavan Port with New Palghar    Metro Rail News",
+    "src": "IR",
+    "time": "18d ago",
+    "link": "https://www.google.com/search?q=Western%20Railway%20Floats%2076410%20Cr%20EPC%20Tender%20for%202223km%20Double%20Line%20Linking%20Vadhavan%20Port%20wi",
+    "type": "railways",
+    "fetchedAt": "2026-11-29T08:00:00+00:00",
+    "ageDays": 18
+  },
+  {
+    "title": "MoRTH proposes stricter tender conditions for EPC highway contracts - Decode Civils",
+    "desc": "MoRTH proposes stricter tender conditions for EPC highway contracts    Decode Civils",
     "src": "MoRTH",
-    "time": "20d ago",
-    "link": "https://www.google.com/search?q=MoRTH%20Revises%20Model%20EPC%20Agreement%20For%20National%20Highway%20Projects%20%20Legal%20500",
+    "time": "19d ago",
+    "link": "https://www.google.com/search?q=MoRTH%20proposes%20stricter%20tender%20conditions%20for%20EPC%20highway%20contracts%20%20Decode%20Civils",
     "type": "highways",
-    "fetchedAt": "2026-11-27T08:00:00+00:00",
-    "ageDays": 20
-  },
-  {
-    "title": "Union Minister Nitin Gadkari Announces National Highway Projects Worth ₹75,000 Crore for West Bengal - Press Information Bureau",
-    "desc": "Union Minister Nitin Gadkari Announces National Highway Projects Worth ₹75,000 Crore for West Bengal    Press Information Bureau",
-    "src": "MoRTH",
-    "time": "21d ago",
-    "link": "https://www.google.com/search?q=Union%20Minister%20Nitin%20Gadkari%20Announces%20National%20Highway%20Projects%20Worth%2075000%20Crore%20for%20Wes",
-    "type": "highways",
-    "fetchedAt": "2026-11-26T08:00:00+00:00",
-    "ageDays": 21
-  },
-  {
-    "title": "Srm Contractors wins Rs 111.16 crore order from NHAI for Gujarat highway project - scanx.trade",
-    "desc": "Srm Contractors wins Rs 111.16 crore order from NHAI for Gujarat highway project    scanx.trade",
-    "src": "NHAI",
-    "time": "22d ago",
-    "link": "https://www.google.com/search?q=Srm%20Contractors%20wins%20Rs%2011116%20crore%20order%20from%20NHAI%20for%20Gujarat%20highway%20project%20%20scanxtrad",
-    "type": "highways",
-    "fetchedAt": "2026-11-25T08:00:00+00:00",
-    "ageDays": 22
-  },
-  {
-    "title": "Highway Infrastructure HILINFRA Rs 12 Crore Work Order Win - Kalkine India",
-    "desc": "Highway Infrastructure HILINFRA Rs 12 Crore Work Order Win    Kalkine India",
-    "src": "Infra Order",
-    "time": "22d ago",
-    "link": "https://www.google.com/search?q=Highway%20Infrastructure%20HILINFRA%20Rs%2012%20Crore%20Work%20Order%20Win%20%20Kalkine%20India",
-    "type": "corporate",
-    "fetchedAt": "2026-11-25T03:40:00+00:00",
-    "ageDays": 22
-  },
-  {
-    "title": "RMC Switchgears receives Letter of Intent for an estimated ₹521.84 crore turnkey distribution",
-    "desc": "The proposed work package covers substations, transformers, HT lines and allied infrastructure under an ADB-funded programme JAIPUR, India, Nov. 25, 2026 /PRNewswire/ -- RMC Switch",
-    "src": "The Tribune",
-    "time": "22d ago",
-    "link": "https://www.tribuneindia.com/news/business/rmc-switchgears-receives-letter-of-intent-for-an-estimated-%e2%82%b9521-84-crore-turnkey-distribution-infrastructure-package-in-maharashtra/",
-    "type": "highways",
-    "fetchedAt": "2026-11-25T10:50:32+00:00",
-    "ageDays": 22
+    "fetchedAt": "2026-11-29T01:30:04+00:00",
+    "ageDays": 19
   }
 ]
