@@ -1,12 +1,32 @@
 [
   {
-    "title": "NHAI Scraps Reliance Infra's NH-2 Six-Laning Contract In Jharkhand After Over Five Years",
-    "desc": "The National Highways Authority of India (NHAI) has cancelled Reliance Infrastructure's contract to widen a 59.66 km section of NH-2 in Jharkhand to s",
-    "src": "Arun Dhital",
-    "time": "Recent",
-    "link": "https://swarajyamag.com/news-brief/nhai-scraps-reliance-infras-nh-2-six-laning-contract-in-jharkhand-after-over-five-years",
+    "title": "‘Do not call this an accident’: Union warned of safety lapses 13 days before Chinakuri mine disaster",
+    "desc": "The Chinakuri mine disaster claimed 50 lives, with 20 workers still trapped. Safety warnings were issued 13 days prior, but ignored. Hazardous gases, flooding, and damaged equipmen",
+    "src": "downtoearth",
+    "time": "19h ago",
+    "link": "https://www.downtoearth.org.in/mining/do-not-call-this-an-accident-union-warned-of-safety-lapses-13-days-before-chinakuri-mine-disaster",
+    "type": "mining",
+    "fetchedAt": "2026-12-24T12:39:05+00:00",
+    "ageDays": 0
+  },
+  {
+    "title": "NBCC Sold Delhi Luxury Flats For ₹1,892 Crore. But That’s Just One Part Of The Government Builder’s Bigger Business",
+    "desc": "State-owned construction and project management company NBCC (India) Limited has raised ₹1,892.07 crore through the second e-auction of luxury apartments at its Avenue Towers proje",
+    "src": "inventiva",
+    "time": "21h ago",
+    "link": "https://www.inventiva.co.in/trends/nbcc-sold-delhi-luxury-flats-for-%E2%82%B91892-crore-but-thats-just-one-part-of-the-government-builders-bigger-business/",
     "type": "highways",
-    "fetchedAt": "2026-12-24T19:36:26.788020+00:00",
+    "fetchedAt": "2026-12-24T10:25:36+00:00",
+    "ageDays": 0
+  },
+  {
+    "title": "Pace Digitek shares jump over 5%, rebound 28% from October lows. Here's why",
+    "desc": "Pace Digitek shares rallied over 5% after its subsidiary Lineage Power secured a Rs 367.33 crore order from G R Infraprojects for a 200 MW/400 MWh battery energy storage system pro",
+    "src": "economictimes_indiatimes",
+    "time": "22h ago",
+    "link": "https://economictimes.indiatimes.com/markets/stocks/news/pace-digitek-shares-jump-over-5-rebound-28-from-october-lows-heres-why/articleshow/137009744.cms",
+    "type": "highways",
+    "fetchedAt": "2026-12-24T09:25:36+00:00",
     "ageDays": 0
   },
   {
@@ -16,7 +36,7 @@
     "time": "Recent",
     "link": "https://www.business-standard.com/companies/news/france-s-vinci-highways-enters-india-with-1-5-bn-macquarie-highway-deal-126122301386_1.html",
     "type": "highways",
-    "fetchedAt": "2026-12-24T19:36:26.788020+00:00",
+    "fetchedAt": "2026-12-25T07:59:24.903340+00:00",
     "ageDays": 0
   },
   {
@@ -26,7 +46,7 @@
     "time": "Recent",
     "link": "https://www.freemalaysiatoday.com/category/business/2026/12/21/india-s-coal-mine-disaster-prompts-review-of-private-operator-s-contract-safety-audits",
     "type": "mining",
-    "fetchedAt": "2026-12-24T19:36:26.788020+00:00",
+    "fetchedAt": "2026-12-25T07:59:24.903340+00:00",
     "ageDays": 0
   },
   {
@@ -36,7 +56,7 @@
     "time": "Recent",
     "link": "https://www.mining.com/web/india-coal-mine-disaster-prompts-review-of-private-mining-contract-safety-audits/",
     "type": "mining",
-    "fetchedAt": "2026-12-24T19:36:26.788020+00:00",
+    "fetchedAt": "2026-12-25T07:59:24.903340+00:00",
     "ageDays": 0
   },
   {
@@ -46,7 +66,7 @@
     "time": "Recent",
     "link": "https://www.indiatoday.in/india/story/chinakuri-mine-contract-bkb-transport-bccl-debarment-ecl-scrutiny-3067240-2026-12-23",
     "type": "mining",
-    "fetchedAt": "2026-12-24T19:36:26.788020+00:00",
+    "fetchedAt": "2026-12-25T07:59:24.903340+00:00",
     "ageDays": 0
   },
   {
@@ -56,7 +76,7 @@
     "time": "Recent",
     "link": "https://www.thehindubusinessline.com/news/bengal-coal-mine-disaster-prompts-review-of-private-mining-contract-safety-audits/article71837439.ece",
     "type": "mining",
-    "fetchedAt": "2026-12-24T19:36:26.788020+00:00",
+    "fetchedAt": "2026-12-25T07:59:24.903340+00:00",
     "ageDays": 0
   },
   {
@@ -66,7 +86,7 @@
     "time": "Recent",
     "link": "https://thewest.com.au/news/disaster-and-emergency/no-chance-of-survivors-in-india-coal-mine-disaster-c-23331071",
     "type": "mining",
-    "fetchedAt": "2026-12-24T19:36:26.788020+00:00",
+    "fetchedAt": "2026-12-25T07:59:24.903340+00:00",
     "ageDays": 0
   },
   {
@@ -76,17 +96,7 @@
     "time": "Recent",
     "link": "https://www.freemalaysiatoday.com/category/world/2026/12/20/indian-coal-mine-disaster-prompts-review-of-private-mining-contracts",
     "type": "mining",
-    "fetchedAt": "2026-12-24T19:36:26.788020+00:00",
-    "ageDays": 0
-  },
-  {
-    "title": "Death toll rises to 42 from India coal mine blast",
-    "desc": "The Indian government has confirmed another six bodies have been recovered after a coal mine blast on Sunday.",
-    "src": "Staff Writers Reuters Premium",
-    "time": "Recent",
-    "link": "https://thewest.com.au/news/disaster-and-emergency/death-toll-rises-to-42-from-india-coal-mine-blast-c-23318017",
-    "type": "mining",
-    "fetchedAt": "2026-12-24T19:36:26.788020+00:00",
+    "fetchedAt": "2026-12-25T07:59:24.903340+00:00",
     "ageDays": 0
   },
   {
@@ -96,7 +106,7 @@
     "time": "Recent",
     "link": "https://thewest.com.au/news/disaster-and-emergency/grief-anger-mount-as-india-mine-blast-deaths-reach-50-c-23322395",
     "type": "mining",
-    "fetchedAt": "2026-12-24T19:36:26.788020+00:00",
+    "fetchedAt": "2026-12-25T07:59:24.903340+00:00",
     "ageDays": 0
   },
   {
@@ -106,7 +116,7 @@
     "time": "Recent",
     "link": "https://www.news18.com/videos/india/west-bengal-coal-mine-rescue-enters-day-6-drilling-machine-deployed-to-reach-trapped-workers-10474553.html",
     "type": "mining",
-    "fetchedAt": "2026-12-24T19:36:26.788020+00:00",
+    "fetchedAt": "2026-12-25T07:59:24.903340+00:00",
     "ageDays": 0
   },
   {
@@ -116,7 +126,7 @@
     "time": "Recent",
     "link": "https://economictimes.indiatimes.com/news/india/rs-500-750-daily-wages-forced-overtime-workers-flag-exploitation-at-asansol-coal-mine/articleshow/136903468.cms",
     "type": "mining",
-    "fetchedAt": "2026-12-24T19:36:26.788020+00:00",
+    "fetchedAt": "2026-12-25T07:59:24.903340+00:00",
     "ageDays": 0
   },
   {
@@ -126,7 +136,7 @@
     "time": "Recent",
     "link": "https://www.business-standard.com/industry/news/bengal-mine-blast-prompts-review-of-private-mining-contract-safety-audits-126121900973_1.html",
     "type": "mining",
-    "fetchedAt": "2026-12-24T19:36:26.788020+00:00",
+    "fetchedAt": "2026-12-25T07:59:24.903340+00:00",
     "ageDays": 0
   },
   {
@@ -136,7 +146,7 @@
     "time": "Recent",
     "link": "https://thewest.com.au/news/disaster-and-emergency/flooding-stalls-recovery-of-missing-miners-in-india-c-23327377",
     "type": "mining",
-    "fetchedAt": "2026-12-24T19:36:26.788020+00:00",
+    "fetchedAt": "2026-12-25T07:59:24.903340+00:00",
     "ageDays": 0
   },
   {
@@ -146,7 +156,7 @@
     "time": "Recent",
     "link": "https://economictimes.indiatimes.com/news/india/rahul-gandhi-alleges-criminal-negligence-in-asansol-mine-blast-demands-action/videoshow/136978707.cms",
     "type": "mining",
-    "fetchedAt": "2026-12-24T19:36:26.788020+00:00",
+    "fetchedAt": "2026-12-25T07:59:24.903340+00:00",
     "ageDays": 0
   },
   {
@@ -156,7 +166,7 @@
     "time": "Recent",
     "link": "https://www.thehindubusinessline.com/opinion/editorial/chinakuri-tragedy/article71841324.ece",
     "type": "mining",
-    "fetchedAt": "2026-12-24T19:36:26.788020+00:00",
+    "fetchedAt": "2026-12-25T07:59:24.903340+00:00",
     "ageDays": 0
   },
   {
@@ -166,7 +176,7 @@
     "time": "Recent",
     "link": "https://swarajyamag.com/news-brief/indian-infrastructure-major-skipper-bags-rs-1520-crore-orders-order-book-hits-record-rs-12000-crore-in-india-and-abroad",
     "type": "highways",
-    "fetchedAt": "2026-12-24T19:36:26.788020+00:00",
+    "fetchedAt": "2026-12-25T07:59:24.903340+00:00",
     "ageDays": 0
   },
   {
@@ -176,7 +186,7 @@
     "time": "Recent",
     "link": "https://economictimes.indiatimes.com/news/defence/france-orders-new-scalp-mk-ii-missile-for-rafale-by-2029-what-changes-from-the-version-used-by-india/articleshow/136922567.cms",
     "type": "highways",
-    "fetchedAt": "2026-12-24T19:36:26.788020+00:00",
+    "fetchedAt": "2026-12-25T07:59:24.903340+00:00",
     "ageDays": 0
   },
   {
@@ -186,7 +196,7 @@
     "time": "Recent",
     "link": "https://dev.to/embeddskills_50e419edd868/how-does-indias-upi-soundbox-work-2mn0",
     "type": "highways",
-    "fetchedAt": "2026-12-24T19:36:26.788020+00:00",
+    "fetchedAt": "2026-12-25T07:59:24.903340+00:00",
     "ageDays": 0
   },
   {
@@ -196,7 +206,7 @@
     "time": "Recent",
     "link": "https://www.scmp.com/news/china/military/article/3379248/bangladesh-buy-j-10ce-fighters-boost-chinese-military-aircraft-exports",
     "type": "highways",
-    "fetchedAt": "2026-12-24T19:36:26.788020+00:00",
+    "fetchedAt": "2026-12-25T07:59:24.903340+00:00",
     "ageDays": 0
   },
   {
@@ -206,7 +216,7 @@
     "time": "Recent",
     "link": "https://economictimes.indiatimes.com/markets/stocks/news/ai-is-hungry-for-power-can-indias-power-and-electrical-equipment-stocks-deliver-big-returns-in-2027/articleshow/136969802.cms",
     "type": "highways",
-    "fetchedAt": "2026-12-24T19:36:26.788020+00:00",
+    "fetchedAt": "2026-12-25T07:59:24.903340+00:00",
     "ageDays": 0
   },
   {
@@ -216,7 +226,7 @@
     "time": "Recent",
     "link": "https://www.bloomberg.com/news/articles/2026-12-21/india-s-black-box-may-hire-1-000-as-data-center-orders-grow",
     "type": "highways",
-    "fetchedAt": "2026-12-24T19:36:26.788020+00:00",
+    "fetchedAt": "2026-12-25T07:59:24.903340+00:00",
     "ageDays": 0
   },
   {
@@ -226,7 +236,7 @@
     "time": "Recent",
     "link": "https://www.livemint.com/news/india-proposals-end-black-sea-attacks-estonia-envoy-11797824353486.html",
     "type": "highways",
-    "fetchedAt": "2026-12-24T19:36:26.788020+00:00",
+    "fetchedAt": "2026-12-25T07:59:24.903340+00:00",
     "ageDays": 0
   },
   {
@@ -236,7 +246,7 @@
     "time": "Recent",
     "link": "https://dev.to/yusufmudagal/is-your-vibe-coded-website-really-yours-an-exit-plan-feg",
     "type": "highways",
-    "fetchedAt": "2026-12-24T19:36:26.788020+00:00",
+    "fetchedAt": "2026-12-25T07:59:24.903340+00:00",
     "ageDays": 0
   },
   {
@@ -246,7 +256,7 @@
     "time": "Recent",
     "link": "https://swarajyamag.com/infrastructure/national-highway-projects-covering-1408-km-in-indias-border-areas-face-delays-centre",
     "type": "highways",
-    "fetchedAt": "2026-12-24T19:36:26.788020+00:00",
+    "fetchedAt": "2026-12-25T07:59:24.903340+00:00",
     "ageDays": 0
   },
   {
@@ -256,7 +266,7 @@
     "time": "Recent",
     "link": "https://www.ndtvprofit.com/india/bel-bags-rs-440-crore-defence-ministry-order-for-navys-shakti-electronic-warfare-systems-12499551",
     "type": "highways",
-    "fetchedAt": "2026-12-24T19:36:26.788020+00:00",
+    "fetchedAt": "2026-12-25T07:59:24.903340+00:00",
     "ageDays": 0
   },
   {
@@ -266,7 +276,7 @@
     "time": "Recent",
     "link": "https://www.business-standard.com/companies/news/black-box-may-hire-1-000-people-as-data-centre-orders-grow-beyond-us-126122100334_1.html",
     "type": "highways",
-    "fetchedAt": "2026-12-24T19:36:26.788020+00:00",
+    "fetchedAt": "2026-12-25T07:59:24.903340+00:00",
     "ageDays": 0
   },
   {
@@ -276,7 +286,7 @@
     "time": "Recent",
     "link": "https://www.ndtvprofit.com/business/budget-2027-ai-and-data-centre-stocks-that-could-benefit-according-to-analysts-bse-nse-sensex-budget-2027-expectations-markets-today-trending-12506464",
     "type": "highways",
-    "fetchedAt": "2026-12-24T19:36:26.788020+00:00",
+    "fetchedAt": "2026-12-25T07:59:24.903340+00:00",
     "ageDays": 0
   },
   {
@@ -286,7 +296,7 @@
     "time": "Recent",
     "link": "https://www.ndtvprofit.com/markets/budget-2027-will-the-ai-electricity-rush-lift-power-transmission-stocks-12494109",
     "type": "highways",
-    "fetchedAt": "2026-12-24T19:36:26.788020+00:00",
+    "fetchedAt": "2026-12-25T07:59:24.903340+00:00",
     "ageDays": 0
   },
   {
@@ -296,7 +306,7 @@
     "time": "Recent",
     "link": "https://www.thehindubusinessline.com/info-tech/trai-places-tariffs-for-all-domestic-leased-circuits-under-forbearance/article71845004.ece",
     "type": "highways",
-    "fetchedAt": "2026-12-24T19:36:26.788020+00:00",
+    "fetchedAt": "2026-12-25T07:59:24.903340+00:00",
     "ageDays": 0
   },
   {
@@ -306,7 +316,7 @@
     "time": "Recent",
     "link": "https://dev.to/thinkstak/vps-for-algo-trading-how-to-choose-and-set-up-a-server-for-mt5-and-broker-apis-316l",
     "type": "highways",
-    "fetchedAt": "2026-12-24T19:36:26.788020+00:00",
+    "fetchedAt": "2026-12-25T07:59:24.903340+00:00",
     "ageDays": 0
   },
   {
@@ -316,7 +326,7 @@
     "time": "Recent",
     "link": "https://www.livemint.com/industry/infrastructure/vande-bharat-sleeper-trains-update-five-more-trains-to-run-in-first-half-of-2027-says-report-check-key-routes-here-11797580448360.html",
     "type": "railways",
-    "fetchedAt": "2026-12-24T19:36:26.788020+00:00",
+    "fetchedAt": "2026-12-25T07:59:24.903340+00:00",
     "ageDays": 0
   },
   {
@@ -327,16 +337,6 @@
     "link": "https://www.google.com/search?q=NHAI%20awards%20945%20cr%20contract%20to%20finish%20stalled%20KagalPeth%20Naka%20highway%20work%20%20ET%20Infra",
     "type": "highways",
     "fetchedAt": "2026-12-23T14:40:10+00:00",
-    "ageDays": 1
-  },
-  {
-    "title": "Chinakuri mine contract: Blast-hit Bengal mine handed to firm facing two-year ban by Coal India arm - India Today",
-    "desc": "Chinakuri mine contract: Blast-hit Bengal mine handed to firm facing two-year ban by Coal India arm    India Today",
-    "src": "CIL",
-    "time": "1d ago",
-    "link": "https://www.google.com/search?q=Chinakuri%20mine%20contract%20Blasthit%20Bengal%20mine%20handed%20to%20firm%20facing%20twoyear%20ban%20by%20Coal%20Ind",
-    "type": "mining",
-    "fetchedAt": "2026-12-23T06:10:11+00:00",
     "ageDays": 1
   },
   {
@@ -380,36 +380,6 @@
     "ageDays": 1
   },
   {
-    "title": "Today’s top News -23 December 2026",
-    "desc": "TODAYS TOP NEWS ———————————— 1. On the second day of the Winter Session, the government agreed to a day-long discussion on the recent tribal protests in Chhattisgarh and elsewhere.",
-    "src": "saachibaat",
-    "time": "1d ago",
-    "link": "https://saachibaat.com/politics/todays-top-news-23-december-2026/",
-    "type": "mining",
-    "fetchedAt": "2026-12-23T03:55:24+00:00",
-    "ageDays": 1
-  },
-  {
-    "title": "Stock Market Today: All You Need To Know Going Into Trade On December 23",
-    "desc": "All you need to know before going into trade on Wednesday.",
-    "src": "ndtvprofit",
-    "time": "1d ago",
-    "link": "https://www.ndtvprofit.com/markets/stock-market-today-all-you-need-to-know-going-into-trade-on-december-23-12501685",
-    "type": "mining",
-    "fetchedAt": "2026-12-23T01:11:53+00:00",
-    "ageDays": 1
-  },
-  {
-    "title": "GIFT Nifty down 25 pts; Svatantra Microfin, Grasim, L&T, Maruti, DRL, NSE among top stocks in focus",
-    "desc": "Stocks like Svatantra Microfin, Dr Reddys, L&T, Maruti Suzuki, NSE, Grasim, BSE, Jio Financial, BEL, Sillverton, NBCC, Bosch and others will be in the spotlight on Wednesday, Decem",
-    "src": "businesstoday",
-    "time": "1d ago",
-    "link": "https://www.businesstoday.in/markets/trending-stocks/story/gift-nifty-down-25-pts-svatantra-microfin-grasim-lt-maruti-drl-nse-among-top-stocks-in-focus-575173-2026-12-23",
-    "type": "highways",
-    "fetchedAt": "2026-12-23T02:25:33+00:00",
-    "ageDays": 1
-  },
-  {
     "title": "NHAI awards fresh Rs 944-cr contract to complete Kagal-Satara six-laning project - The Indian Express",
     "desc": "NHAI awards fresh Rs 944-cr contract to complete Kagal-Satara six-laning project    The Indian Express",
     "src": "NHAI",
@@ -420,13 +390,13 @@
     "ageDays": 2
   },
   {
-    "title": "PNC Infratech Q1FY27 standalone PAT up 235% on NHAI award - scanx.trade",
-    "desc": "PNC Infratech Q1FY27 standalone PAT up 235% on NHAI award    scanx.trade",
-    "src": "NHAI EPC",
+    "title": "Chinakuri mine contract: Blast-hit Bengal mine handed to firm facing two-year ban by Coal India arm - India Today",
+    "desc": "Chinakuri mine contract: Blast-hit Bengal mine handed to firm facing two-year ban by Coal India arm    India Today",
+    "src": "CIL",
     "time": "2d ago",
-    "link": "https://www.google.com/search?q=PNC%20Infratech%20Q1FY27%20standalone%20PAT%20up%20235%20on%20NHAI%20award%20%20scanxtrade",
-    "type": "highways",
-    "fetchedAt": "2026-12-22T09:35:07+00:00",
+    "link": "https://www.google.com/search?q=Chinakuri%20mine%20contract%20Blasthit%20Bengal%20mine%20handed%20to%20firm%20facing%20twoyear%20ban%20by%20Coal%20Ind",
+    "type": "mining",
+    "fetchedAt": "2026-12-23T06:10:11+00:00",
     "ageDays": 2
   },
   {
@@ -437,16 +407,6 @@
     "link": "https://www.google.com/search?q=mjunction%20secures%2060%20share%20of%20Coal%20Indias%20eauction%20contract%20%20Construction%20Week%20India",
     "type": "mining",
     "fetchedAt": "2026-12-22T08:36:12+00:00",
-    "ageDays": 2
-  },
-  {
-    "title": "MoPSW year-end review 2026: Major ports handle record 915.17 MT cargo; inland waterways movement rises to 218 MT - DD India",
-    "desc": "MoPSW year-end review 2026: Major ports handle record 915.17 MT cargo; inland waterways movement rises to 218 MT    DD India",
-    "src": "Ports",
-    "time": "2d ago",
-    "link": "https://www.google.com/search?q=MoPSW%20yearend%20review%202026%20Major%20ports%20handle%20record%2091517%20MT%20cargo%20inland%20waterways%20moveme",
-    "type": "ports",
-    "fetchedAt": "2026-12-22T07:34:00+00:00",
     "ageDays": 2
   },
   {
@@ -470,33 +430,73 @@
     "ageDays": 3
   },
   {
+    "title": "MoPSW year-end review 2026: Major ports handle record 915.17 MT cargo; inland waterways movement rises to 218 MT - DD India",
+    "desc": "MoPSW year-end review 2026: Major ports handle record 915.17 MT cargo; inland waterways movement rises to 218 MT    DD India",
+    "src": "Ports",
+    "time": "3d ago",
+    "link": "https://www.google.com/search?q=MoPSW%20yearend%20review%202026%20Major%20ports%20handle%20record%2091517%20MT%20cargo%20inland%20waterways%20moveme",
+    "type": "ports",
+    "fetchedAt": "2026-12-22T07:34:00+00:00",
+    "ageDays": 3
+  },
+  {
+    "title": "G R Infraprojects Wins ₹1453.57 Cr NH-56 Gujarat Road Project On Hybrid Annuity Mode - scanx.trade",
+    "desc": "G R Infraprojects Wins ₹1453.57 Cr NH-56 Gujarat Road Project On Hybrid Annuity Mode    scanx.trade",
+    "src": "NHAI EPC",
+    "time": "4d ago",
+    "link": "https://www.google.com/search?q=G%20R%20Infraprojects%20Wins%20145357%20Cr%20NH56%20Gujarat%20Road%20Project%20On%20Hybrid%20Annuity%20Mode%20%20scanxtr",
+    "type": "highways",
+    "fetchedAt": "2026-12-20T10:55:53+00:00",
+    "ageDays": 4
+  },
+  {
+    "title": "Chinakuri mine blast: Shatrughan shares Mahua’s video on ‘contract irregularities’ - The Statesman",
+    "desc": "Chinakuri mine blast: Shatrughan shares Mahua’s video on ‘contract irregularities’    The Statesman",
+    "src": "CIL",
+    "time": "4d ago",
+    "link": "https://www.google.com/search?q=Chinakuri%20mine%20blast%20Shatrughan%20shares%20Mahuas%20video%20on%20contract%20irregularities%20%20The%20States",
+    "type": "mining",
+    "fetchedAt": "2026-12-20T16:54:00+00:00",
+    "ageDays": 4
+  },
+  {
+    "title": "Highway builders' federation asks NHAI not to apply new contractor ratings to projects awarded before February 2026 - PropNewsTime",
+    "desc": "Highway builders' federation asks NHAI not to apply new contractor ratings to projects awarded before February 2026    PropNewsTime",
+    "src": "Infra 2026",
+    "time": "4d ago",
+    "link": "https://www.google.com/search?q=Highway%20builders%20federation%20asks%20NHAI%20not%20to%20apply%20new%20contractor%20ratings%20to%20projects%20awar",
+    "type": "highways",
+    "fetchedAt": "2026-12-20T18:30:00+00:00",
+    "ageDays": 4
+  },
+  {
     "title": "West Bengal mine blast: Ownership change row in contract - The New Indian Express",
     "desc": "West Bengal mine blast: Ownership change row in contract    The New Indian Express",
     "src": "CIL",
-    "time": "4d ago",
+    "time": "5d ago",
     "link": "https://www.google.com/search?q=West%20Bengal%20mine%20blast%20Ownership%20change%20row%20in%20contract%20%20The%20New%20Indian%20Express",
     "type": "mining",
     "fetchedAt": "2026-12-20T02:14:21+00:00",
-    "ageDays": 4
+    "ageDays": 5
+  },
+  {
+    "title": "MAITC questions ECL’s mine contract to debarred firm - MillenniumPost",
+    "desc": "MAITC questions ECL’s mine contract to debarred firm    MillenniumPost",
+    "src": "CIL",
+    "time": "5d ago",
+    "link": "https://www.google.com/search?q=MAITC%20questions%20ECLs%20mine%20contract%20to%20debarred%20firm%20%20MillenniumPost",
+    "type": "mining",
+    "fetchedAt": "2026-12-19T18:30:58+00:00",
+    "ageDays": 5
   },
   {
     "title": "Asansol mine blast: Firm operating mine signed contract just 53 days after incorporation; one more body recovered - Livemint",
     "desc": "Asansol mine blast: Firm operating mine signed contract just 53 days after incorporation; one more body recovered    Livemint",
     "src": "CIL",
-    "time": "4d ago",
+    "time": "5d ago",
     "link": "https://www.google.com/search?q=Asansol%20mine%20blast%20Firm%20operating%20mine%20signed%20contract%20just%2053%20days%20after%20incorporation%20on",
     "type": "mining",
     "fetchedAt": "2026-12-20T04:44:47+00:00",
-    "ageDays": 4
-  },
-  {
-    "title": "Firm tasked with coal extraction at Asansol mine got contract just 53 days after formation | India News - Hindustan Times",
-    "desc": "Firm tasked with coal extraction at Asansol mine got contract just 53 days after formation | India News    Hindustan Times",
-    "src": "CIL",
-    "time": "4d ago",
-    "link": "https://www.google.com/search?q=Firm%20tasked%20with%20coal%20extraction%20at%20Asansol%20mine%20got%20contract%20just%2053%20days%20after%20formation",
-    "type": "mining",
-    "fetchedAt": "2026-12-20T01:01:38+00:00",
-    "ageDays": 4
+    "ageDays": 5
   }
 ]
