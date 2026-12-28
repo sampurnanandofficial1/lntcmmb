@@ -1,12 +1,72 @@
 [
   {
+    "title": "At five of seven Coal India arms, 80% of output is from private miners",
+    "desc": "Contractual production accounted for 67 per cent of CIL's total output of 768 million tonnes during FY26",
+    "src": "business-standard",
+    "time": "14h ago",
+    "link": "https://www.business-standard.com/industry/news/at-five-of-seven-coal-india-arms-80-of-output-is-from-private-miners-126122700634_1.html",
+    "type": "mining",
+    "fetchedAt": "2026-12-27T17:55:38+00:00",
+    "ageDays": 0
+  },
+  {
+    "title": "Year-Ender 2026: Top 5 Winning Stocks and 5 Biggest Losers",
+    "desc": "For retail and institutional investors across India, 2026 proved to be a year of stark divergence rather than smooth index rallies. While broader equity benchmarks moved sideways a",
+    "src": "suspensecrime",
+    "time": "21h ago",
+    "link": "https://suspensecrime.com/business/year-ender-2026-top-5-winning-stocks-and-5-biggest-losers",
+    "type": "highways",
+    "fetchedAt": "2026-12-27T11:14:35+00:00",
+    "ageDays": 0
+  },
+  {
+    "title": "Akhilesh Yadav Accuses ECI and BJP of Nexus in Uttar Pradesh Polls",
+    "desc": "SP Chief Akhilesh Yadav alleges a nexus between the ECI, BJP, and a communications firm. He claims irregularities in electoral rolls and criticizes the CEO of Uttar Pradesh, vowing",
+    "src": "newsable_asianetnews",
+    "time": "20h ago",
+    "link": "https://newsable.asianetnews.com/india/akhilesh-yadav-accuses-eci-and-bjp-of-nexus-in-uttar-pradesh-polls-articleshow-qyln1ev",
+    "type": "railways",
+    "fetchedAt": "2026-12-27T12:00:17+00:00",
+    "ageDays": 0
+  },
+  {
+    "title": "Akhilesh Yadav Links Ahir Regiment Formation to Community Prime Minister",
+    "desc": "Akhilesh Yadav claims an Ahir Regiment is impossible without a Prime Minister from the community. He also alleges a nexus between the Election Commission, the BJP, and campaign fir",
+    "src": "newsable_asianetnews",
+    "time": "20h ago",
+    "link": "https://newsable.asianetnews.com/india/akhilesh-yadav-links-ahir-regiment-formation-to-community-prime-minister-articleshow-trls9bg",
+    "type": "railways",
+    "fetchedAt": "2026-12-27T12:00:06+00:00",
+    "ageDays": 0
+  },
+  {
+    "title": "'Memorandum after memorandum, action taken: zero': Akhilesh Yadav questions BJP campaign firms, govt contracts",
+    "desc": "The Samajwadi Party chief alleged that the two firms had common directors between 2010 and 2017 and handled BJP election campaigns across multiple states, while also receiving publ",
+    "src": "moneycontrol",
+    "time": "21h ago",
+    "link": "https://www.moneycontrol.com/news/india/memorandum-after-memorandum-action-taken-zero-akhilesh-yadav-questions-bjp-campaign-firms-govt-contracts-14111945.html",
+    "type": "railways",
+    "fetchedAt": "2026-12-27T11:37:04+00:00",
+    "ageDays": 0
+  },
+  {
+    "title": "Akhilesh Yadav Alleges Nexus Between BJP Campaigns and Government Contracts",
+    "desc": "Samajwadi Party chief Akhilesh Yadav has alleged a corrupt link between companies managing BJP's election campaigns and lucrative government publicity contracts, claiming the Elect",
+    "src": "newsable_asianetnews",
+    "time": "23h ago",
+    "link": "https://newsable.asianetnews.com/india/akhilesh-yadav-alleges-nexus-between-bjp-campaigns-and-government-contracts-articleshow-o2u8o7x",
+    "type": "railways",
+    "fetchedAt": "2026-12-27T09:00:04+00:00",
+    "ageDays": 0
+  },
+  {
     "title": "France's Vinci Highways enters India with €1.5 bn Macquarie highway deal",
     "desc": "The acquisition of Safeway Concessions marks Vinci Highways' entry into India with nine highway concessions spanning 681 kilometres across Gujarat and Andhra Pradesh",
     "src": "Business Standard; Dhruvaksh Saha",
     "time": "Recent",
     "link": "https://www.business-standard.com/companies/news/france-s-vinci-highways-enters-india-with-1-5-bn-macquarie-highway-deal-126122301386_1.html",
     "type": "highways",
-    "fetchedAt": "2026-12-27T18:31:26.516599+00:00",
+    "fetchedAt": "2026-12-28T08:44:16.648327+00:00",
     "ageDays": 0
   },
   {
@@ -16,17 +76,7 @@
     "time": "Recent",
     "link": "https://swarajyamag.com/infrastructure/maharashtra-vadhavan-ports-32-km-link-to-delhi-mumbai-expressway-and-nh-48-targeted-for-completion-by-april-2029",
     "type": "highways",
-    "fetchedAt": "2026-12-27T18:31:26.516599+00:00",
-    "ageDays": 0
-  },
-  {
-    "title": "India’s coal mine disaster prompts review of private operator’s contract, safety audits",
-    "desc": "Eastern Coalfields Ltd will review its mine developer and operator arrangements after rescue and recovery operations at the Chinakuri mine are completed.",
-    "src": "Reuters",
-    "time": "Recent",
-    "link": "https://www.freemalaysiatoday.com/category/business/2026/12/21/india-s-coal-mine-disaster-prompts-review-of-private-operator-s-contract-safety-audits",
-    "type": "mining",
-    "fetchedAt": "2026-12-27T18:31:26.516599+00:00",
+    "fetchedAt": "2026-12-28T08:44:16.648327+00:00",
     "ageDays": 0
   },
   {
@@ -36,7 +86,7 @@
     "time": "Recent",
     "link": "https://www.indiatoday.in/india/story/chinakuri-mine-contract-bkb-transport-bccl-debarment-ecl-scrutiny-3067240-2026-12-23",
     "type": "mining",
-    "fetchedAt": "2026-12-27T18:31:26.516599+00:00",
+    "fetchedAt": "2026-12-28T08:44:16.648327+00:00",
     "ageDays": 0
   },
   {
@@ -46,27 +96,7 @@
     "time": "Recent",
     "link": "https://thewest.com.au/news/disaster-and-emergency/no-chance-of-survivors-in-india-coal-mine-disaster-c-23331071",
     "type": "mining",
-    "fetchedAt": "2026-12-27T18:31:26.516599+00:00",
-    "ageDays": 0
-  },
-  {
-    "title": "Rs 500-750 daily wages, forced overtime: Workers flag exploitation at Asansol coal mine - The Economic Times",
-    "desc": "Workers at Chinakuri No. 3 Colliery reported daily pay of ₹500-750, while contractors received ₹1,400-1,500. Workers alleged IMPPL imposed overtime at unchanged rates, while contra",
-    "src": "Jayatri Nag",
-    "time": "Recent",
-    "link": "https://economictimes.indiatimes.com/news/india/rs-500-750-daily-wages-forced-overtime-workers-flag-exploitation-at-asansol-coal-mine/articleshow/136903468.cms",
-    "type": "mining",
-    "fetchedAt": "2026-12-27T18:31:26.516599+00:00",
-    "ageDays": 0
-  },
-  {
-    "title": "Flooding stalls recovery of missing miners in India",
-    "desc": "Nine days after an explosion in an Indian coal mine, rescuers are scouring the deepest sections with underwater cameras in a desperate search for survivors.",
-    "src": "Jatindra Dash Reuters Premium",
-    "time": "Recent",
-    "link": "https://thewest.com.au/news/disaster-and-emergency/flooding-stalls-recovery-of-missing-miners-in-india-c-23327377",
-    "type": "mining",
-    "fetchedAt": "2026-12-27T18:31:26.516599+00:00",
+    "fetchedAt": "2026-12-28T08:44:16.648327+00:00",
     "ageDays": 0
   },
   {
@@ -76,7 +106,7 @@
     "time": "Recent",
     "link": "https://economictimes.indiatimes.com/news/india/rahul-gandhi-alleges-criminal-negligence-in-asansol-mine-blast-demands-action/videoshow/136978707.cms",
     "type": "mining",
-    "fetchedAt": "2026-12-27T18:31:26.516599+00:00",
+    "fetchedAt": "2026-12-28T08:44:16.648327+00:00",
     "ageDays": 0
   },
   {
@@ -86,7 +116,7 @@
     "time": "Recent",
     "link": "https://www.thehindubusinessline.com/opinion/editorial/chinakuri-tragedy/article71841324.ece",
     "type": "mining",
-    "fetchedAt": "2026-12-27T18:31:26.516599+00:00",
+    "fetchedAt": "2026-12-28T08:44:16.648327+00:00",
     "ageDays": 0
   },
   {
@@ -96,7 +126,17 @@
     "time": "Recent",
     "link": "https://swarajyamag.com/news-brief/indian-infrastructure-major-skipper-bags-rs-1520-crore-orders-order-book-hits-record-rs-12000-crore-in-india-and-abroad",
     "type": "highways",
-    "fetchedAt": "2026-12-27T18:31:26.516599+00:00",
+    "fetchedAt": "2026-12-28T08:44:16.648327+00:00",
+    "ageDays": 0
+  },
+  {
+    "title": "India’s 2027 Infrastructure Push: Highway Maintenance and Shipbuilding Expansion",
+    "desc": "India will prioritise upkeep of its expanding highway network and domestic shipbuilding capacity in 2027, with plans for an NHAI maintenance wing, shipbuilding clusters and 40,000 ",
+    "src": "PTI Follow us Share Font Size Abc Small Abc Medium Abc Large Save Print",
+    "time": "Recent",
+    "link": "https://economictimes.indiatimes.com/news/economy/infrastructure/government-shifts-focus-to-highway-upkeep-shipbuilding-capacity-expansion-in-2027/articleshow/137099755.cms",
+    "type": "highways",
+    "fetchedAt": "2026-12-28T08:44:16.648327+00:00",
     "ageDays": 0
   },
   {
@@ -106,7 +146,17 @@
     "time": "Recent",
     "link": "https://economictimes.indiatimes.com/news/defence/france-orders-new-scalp-mk-ii-missile-for-rafale-by-2029-what-changes-from-the-version-used-by-india/articleshow/136922567.cms",
     "type": "highways",
-    "fetchedAt": "2026-12-27T18:31:26.516599+00:00",
+    "fetchedAt": "2026-12-28T08:44:16.648327+00:00",
+    "ageDays": 0
+  },
+  {
+    "title": "India's manufacturing dream needs more than just free-trade agreements",
+    "desc": "FTAs offer India wider export access, but a manufacturing revival depends on investment, infrastructure, competitive costs and stronger domestic supply chains.",
+    "src": "Business Standard; Debashis Basu",
+    "time": "Recent",
+    "link": "https://www.business-standard.com/opinion/columns/india-s-manufacturing-dream-needs-more-than-just-free-trade-agreements-126122700744_1.html",
+    "type": "highways",
+    "fetchedAt": "2026-12-28T08:44:16.648327+00:00",
     "ageDays": 0
   },
   {
@@ -116,7 +166,7 @@
     "time": "Recent",
     "link": "https://www.scmp.com/news/china/military/article/3379248/bangladesh-buy-j-10ce-fighters-boost-chinese-military-aircraft-exports",
     "type": "highways",
-    "fetchedAt": "2026-12-27T18:31:26.516599+00:00",
+    "fetchedAt": "2026-12-28T08:44:16.648327+00:00",
     "ageDays": 0
   },
   {
@@ -126,27 +176,17 @@
     "time": "Recent",
     "link": "https://economictimes.indiatimes.com/markets/stocks/news/ai-is-hungry-for-power-can-indias-power-and-electrical-equipment-stocks-deliver-big-returns-in-2027/articleshow/136969802.cms",
     "type": "highways",
-    "fetchedAt": "2026-12-27T18:31:26.516599+00:00",
+    "fetchedAt": "2026-12-28T08:44:16.648327+00:00",
     "ageDays": 0
   },
   {
-    "title": "Black Box may hire 1,000 as data centre orders grow",
-    "desc": "Black Box may hire up to 1,000 as global AI infra spending boosts data centre orders beyond the US, with growth expected in Europe and India.",
-    "src": "Bloomberg",
+    "title": "Bangladesh’s ousted PM Hasina heads home despite death sentence",
+    "desc": "By Aftab Ahmed and Ruma Paul NEW DELHI/DHAKA, Dec 28 (Reuters) – Sheikh Hasina, who led Bangladesh for two decades with an increasingly iron grip, survived military rule and many a",
+    "src": "Syndicated Content",
     "time": "Recent",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-21/india-s-black-box-may-hire-1-000-as-data-center-orders-grow",
+    "link": "https://wkzo.com/2026/12/27/bangladeshs-ousted-pm-hasina-heads-home-despite-death-sentence/",
     "type": "highways",
-    "fetchedAt": "2026-12-27T18:31:26.516599+00:00",
-    "ageDays": 0
-  },
-  {
-    "title": "India has proposed steps to end Black Sea attacks, says Estonian envoy | Today News",
-    "desc": "India and Estonia share a commitment to the rules-based international order, even as Russia’s war reshapes Europe’s security priorities, Estonian Ambassador Kristi Karelsohn told M",
-    "src": "Ramita Mishra",
-    "time": "Recent",
-    "link": "https://www.livemint.com/news/india-proposals-end-black-sea-attacks-estonia-envoy-11797824353486.html",
-    "type": "highways",
-    "fetchedAt": "2026-12-27T18:31:26.516599+00:00",
+    "fetchedAt": "2026-12-28T08:44:16.648327+00:00",
     "ageDays": 0
   },
   {
@@ -156,7 +196,7 @@
     "time": "Recent",
     "link": "https://dev.to/yusufmudagal/is-your-vibe-coded-website-really-yours-an-exit-plan-feg",
     "type": "highways",
-    "fetchedAt": "2026-12-27T18:31:26.516599+00:00",
+    "fetchedAt": "2026-12-28T08:44:16.648327+00:00",
     "ageDays": 0
   },
   {
@@ -166,7 +206,7 @@
     "time": "Recent",
     "link": "https://www.firstpost.com/lifestyle/is-india-ready-to-become-the-next-global-aerospace-hub-14069275.html",
     "type": "highways",
-    "fetchedAt": "2026-12-27T18:31:26.516599+00:00",
+    "fetchedAt": "2026-12-28T08:44:16.648327+00:00",
     "ageDays": 0
   },
   {
@@ -176,7 +216,7 @@
     "time": "Recent",
     "link": "https://swarajyamag.com/infrastructure/national-highway-projects-covering-1408-km-in-indias-border-areas-face-delays-centre",
     "type": "highways",
-    "fetchedAt": "2026-12-27T18:31:26.516599+00:00",
+    "fetchedAt": "2026-12-28T08:44:16.648327+00:00",
     "ageDays": 0
   },
   {
@@ -186,17 +226,17 @@
     "time": "Recent",
     "link": "https://www.ndtvprofit.com/india/bel-bags-rs-440-crore-defence-ministry-order-for-navys-shakti-electronic-warfare-systems-12499551",
     "type": "highways",
-    "fetchedAt": "2026-12-27T18:31:26.516599+00:00",
+    "fetchedAt": "2026-12-28T08:44:16.648327+00:00",
     "ageDays": 0
   },
   {
-    "title": "Black Box may hire 1,000 people as data centre orders grow beyond US",
-    "desc": "The company expects an even stronger fiscal year that starts April 2027, supported by a growing pipeline of orders from global hyperscalers, CEO Sanjeev Shekhar Verma said",
-    "src": "Business Standard; Bloomberg",
+    "title": "Buzzing stocks: NTPC Green, Bharat Forge, BEML, Railtel, Greentech, IREDA, Data Patterns among others",
+    "desc": "Stocks update: NTPC Green, Bharat Forge, BEML and more dominate headlines with new projects, orders, buybacks, and expansions across energy, infrastructure, and manufacturing.",
+    "src": "KS Badri Narayanan",
     "time": "Recent",
-    "link": "https://www.business-standard.com/companies/news/black-box-may-hire-1-000-people-as-data-centre-orders-grow-beyond-us-126122100334_1.html",
+    "link": "https://www.thehindubusinessline.com/markets/buzzing-stocks-ntpc-green-bharat-forge-beml-orcin-railtel-data-patterns-among-others/article71861760.ece",
     "type": "highways",
-    "fetchedAt": "2026-12-27T18:31:26.516599+00:00",
+    "fetchedAt": "2026-12-28T08:44:16.648327+00:00",
     "ageDays": 0
   },
   {
@@ -206,7 +246,7 @@
     "time": "Recent",
     "link": "https://www.ndtvprofit.com/business/budget-2027-ai-and-data-centre-stocks-that-could-benefit-according-to-analysts-bse-nse-sensex-budget-2027-expectations-markets-today-trending-12506464",
     "type": "highways",
-    "fetchedAt": "2026-12-27T18:31:26.516599+00:00",
+    "fetchedAt": "2026-12-28T08:44:16.648327+00:00",
     "ageDays": 0
   },
   {
@@ -216,7 +256,7 @@
     "time": "Recent",
     "link": "https://www.ndtvprofit.com/markets/budget-2027-will-the-ai-electricity-rush-lift-power-transmission-stocks-12494109",
     "type": "highways",
-    "fetchedAt": "2026-12-27T18:31:26.516599+00:00",
+    "fetchedAt": "2026-12-28T08:44:16.648327+00:00",
     "ageDays": 0
   },
   {
@@ -226,7 +266,7 @@
     "time": "Recent",
     "link": "https://www.thehindubusinessline.com/info-tech/trai-places-tariffs-for-all-domestic-leased-circuits-under-forbearance/article71845004.ece",
     "type": "highways",
-    "fetchedAt": "2026-12-27T18:31:26.516599+00:00",
+    "fetchedAt": "2026-12-28T08:44:16.648327+00:00",
     "ageDays": 0
   },
   {
@@ -240,16 +280,6 @@
     "ageDays": 1
   },
   {
-    "title": "IRCON Awards ₹234.07 Crore Contract to HCC for Slope Protection and Infrastructure Development - Indian Masterminds",
-    "desc": "IRCON Awards ₹234.07 Crore Contract to HCC for Slope Protection and Infrastructure Development    Indian Masterminds",
-    "src": "Infra 2026",
-    "time": "1d ago",
-    "link": "https://www.google.com/search?q=IRCON%20Awards%2023407%20Crore%20Contract%20to%20HCC%20for%20Slope%20Protection%20and%20Infrastructure%20Developme",
-    "type": "highways",
-    "fetchedAt": "2026-12-25T21:39:18+00:00",
-    "ageDays": 1
-  },
-  {
     "title": "Highway Infrastructure issues 1 crore warrants, plans Abu Dhabi subsidiary - scanx.trade",
     "desc": "Highway Infrastructure issues 1 crore warrants, plans Abu Dhabi subsidiary    scanx.trade",
     "src": "Highway EPC",
@@ -257,16 +287,6 @@
     "link": "https://www.google.com/search?q=Highway%20Infrastructure%20issues%201%20crore%20warrants%20plans%20Abu%20Dhabi%20subsidiary%20%20scanxtrade",
     "type": "highways",
     "fetchedAt": "2026-12-26T12:50:28+00:00",
-    "ageDays": 1
-  },
-  {
-    "title": "Today’s Top News – 26 December 2026",
-    "desc": "TODAYS TOP NEWS ———————————— 1. The Union Cabinet approved a revamped Model Bilateral Investment Treaty (BIT), replacing the 2015 framework, to make India’s investment regime more ",
-    "src": "saachibaat",
-    "time": "1d ago",
-    "link": "https://saachibaat.com/politics/todays-top-news-26-december-2026/",
-    "type": "mining",
-    "fetchedAt": "2026-12-26T04:17:56+00:00",
     "ageDays": 1
   },
   {
@@ -278,6 +298,16 @@
     "type": "highways",
     "fetchedAt": "2026-12-26T09:15:06+00:00",
     "ageDays": 1
+  },
+  {
+    "title": "IRCON Awards ₹234.07 Crore Contract to HCC for Slope Protection and Infrastructure Development - Indian Masterminds",
+    "desc": "IRCON Awards ₹234.07 Crore Contract to HCC for Slope Protection and Infrastructure Development    Indian Masterminds",
+    "src": "Infra 2026",
+    "time": "2d ago",
+    "link": "https://www.google.com/search?q=IRCON%20Awards%2023407%20Crore%20Contract%20to%20HCC%20for%20Slope%20Protection%20and%20Infrastructure%20Developme",
+    "type": "highways",
+    "fetchedAt": "2026-12-25T21:39:18+00:00",
+    "ageDays": 2
   },
   {
     "title": "NHAI awards ₹945 cr contract to finish stalled Kagal-Peth Naka highway work - ET Infra",
@@ -310,23 +340,23 @@
     "ageDays": 5
   },
   {
-    "title": "mjunction secures 60% share of Coal India’s e-auction contract - Construction Week India",
-    "desc": "mjunction secures 60% share of Coal India’s e-auction contract    Construction Week India",
-    "src": "CIL Subs",
+    "title": "Blast-hit Bengal mine handed to firm facing two-year ban by Coal India arm - India Today",
+    "desc": "Blast-hit Bengal mine handed to firm facing two-year ban by Coal India arm    India Today",
+    "src": "CIL",
     "time": "5d ago",
-    "link": "https://www.google.com/search?q=mjunction%20secures%2060%20share%20of%20Coal%20Indias%20eauction%20contract%20%20Construction%20Week%20India",
+    "link": "https://www.google.com/search?q=Blasthit%20Bengal%20mine%20handed%20to%20firm%20facing%20twoyear%20ban%20by%20Coal%20India%20arm%20%20India%20Today",
     "type": "mining",
-    "fetchedAt": "2026-12-22T08:36:12+00:00",
+    "fetchedAt": "2026-12-23T06:10:11+00:00",
     "ageDays": 5
   },
   {
-    "title": "MoPSW year-end review 2026: Major ports handle record 915.17 MT cargo; inland waterways movement rises to 218 MT - DD India",
-    "desc": "MoPSW year-end review 2026: Major ports handle record 915.17 MT cargo; inland waterways movement rises to 218 MT    DD India",
-    "src": "Ports",
+    "title": "West Bengal Chinakuri coal mine tragedy raises contract award questions - NewsBytes",
+    "desc": "West Bengal Chinakuri coal mine tragedy raises contract award questions    NewsBytes",
+    "src": "CIL",
     "time": "5d ago",
-    "link": "https://www.google.com/search?q=MoPSW%20yearend%20review%202026%20Major%20ports%20handle%20record%2091517%20MT%20cargo%20inland%20waterways%20moveme",
-    "type": "ports",
-    "fetchedAt": "2026-12-22T07:34:00+00:00",
+    "link": "https://www.google.com/search?q=West%20Bengal%20Chinakuri%20coal%20mine%20tragedy%20raises%20contract%20award%20questions%20%20NewsBytes",
+    "type": "mining",
+    "fetchedAt": "2026-12-22T10:35:49+00:00",
     "ageDays": 5
   },
   {
@@ -350,6 +380,26 @@
     "ageDays": 6
   },
   {
+    "title": "mjunction secures 60% share of Coal India’s e-auction contract - Construction Week India",
+    "desc": "mjunction secures 60% share of Coal India’s e-auction contract    Construction Week India",
+    "src": "CIL Subs",
+    "time": "6d ago",
+    "link": "https://www.google.com/search?q=mjunction%20secures%2060%20share%20of%20Coal%20Indias%20eauction%20contract%20%20Construction%20Week%20India",
+    "type": "mining",
+    "fetchedAt": "2026-12-22T08:36:12+00:00",
+    "ageDays": 6
+  },
+  {
+    "title": "MoPSW year-end review 2026: Major ports handle record 915.17 MT cargo; inland waterways movement rises to 218 MT - DD India",
+    "desc": "MoPSW year-end review 2026: Major ports handle record 915.17 MT cargo; inland waterways movement rises to 218 MT    DD India",
+    "src": "Ports",
+    "time": "6d ago",
+    "link": "https://www.google.com/search?q=MoPSW%20yearend%20review%202026%20Major%20ports%20handle%20record%2091517%20MT%20cargo%20inland%20waterways%20moveme",
+    "type": "ports",
+    "fetchedAt": "2026-12-22T07:34:00+00:00",
+    "ageDays": 6
+  },
+  {
     "title": "Highway builders' federation asks NHAI not to apply new contractor ratings to projects awarded before February 2026 - PropNewsTime",
     "desc": "Highway builders' federation asks NHAI not to apply new contractor ratings to projects awarded before February 2026    PropNewsTime",
     "src": "Infra 2026",
@@ -360,6 +410,56 @@
     "ageDays": 7
   },
   {
+    "title": "Debarred firm bagged Bengal mine contract; 53-day-old subsidiary signed agreement - The New Indian Express",
+    "desc": "Debarred firm bagged Bengal mine contract; 53-day-old subsidiary signed agreement    The New Indian Express",
+    "src": "CIL",
+    "time": "8d ago",
+    "link": "https://www.google.com/search?q=Debarred%20firm%20bagged%20Bengal%20mine%20contract%2053dayold%20subsidiary%20signed%20agreement%20%20The%20New%20In",
+    "type": "mining",
+    "fetchedAt": "2026-12-20T03:31:51+00:00",
+    "ageDays": 8
+  },
+  {
+    "title": "Asansol mine blast: Firm operating mine signed contract just 53 days after incorporation; one more body recovered - Livemint",
+    "desc": "Asansol mine blast: Firm operating mine signed contract just 53 days after incorporation; one more body recovered    Livemint",
+    "src": "CIL",
+    "time": "8d ago",
+    "link": "https://www.google.com/search?q=Asansol%20mine%20blast%20Firm%20operating%20mine%20signed%20contract%20just%2053%20days%20after%20incorporation%20on",
+    "type": "mining",
+    "fetchedAt": "2026-12-20T04:44:47+00:00",
+    "ageDays": 8
+  },
+  {
+    "title": "MAITC questions ECL’s mine contract to debarred firm - MillenniumPost",
+    "desc": "MAITC questions ECL’s mine contract to debarred firm    MillenniumPost",
+    "src": "CIL",
+    "time": "8d ago",
+    "link": "https://www.google.com/search?q=MAITC%20questions%20ECLs%20mine%20contract%20to%20debarred%20firm%20%20MillenniumPost",
+    "type": "mining",
+    "fetchedAt": "2026-12-19T18:30:58+00:00",
+    "ageDays": 8
+  },
+  {
+    "title": "Firm tasked with coal extraction at Asansol mine got contract just 53 days after formation | India News - Hindustan Times",
+    "desc": "Firm tasked with coal extraction at Asansol mine got contract just 53 days after formation | India News    Hindustan Times",
+    "src": "CIL",
+    "time": "8d ago",
+    "link": "https://www.google.com/search?q=Firm%20tasked%20with%20coal%20extraction%20at%20Asansol%20mine%20got%20contract%20just%2053%20days%20after%20formation",
+    "type": "mining",
+    "fetchedAt": "2026-12-20T01:01:38+00:00",
+    "ageDays": 8
+  },
+  {
+    "title": "Warnings ignored? Asansol mining contract under scrutiny as workers allege safety lapses - WION",
+    "desc": "Warnings ignored? Asansol mining contract under scrutiny as workers allege safety lapses    WION",
+    "src": "CIL",
+    "time": "8d ago",
+    "link": "https://www.google.com/search?q=Warnings%20ignored%20Asansol%20mining%20contract%20under%20scrutiny%20as%20workers%20allege%20safety%20lapses%20%20W",
+    "type": "mining",
+    "fetchedAt": "2026-12-20T04:06:21+00:00",
+    "ageDays": 8
+  },
+  {
     "title": "B.R.Goyal Infrastructure wins Rs 289.61 crore NHAI LOA - Multibagg AI",
     "desc": "B.R.Goyal Infrastructure wins Rs 289.61 crore NHAI LOA    Multibagg AI",
     "src": "NHAI",
@@ -367,6 +467,16 @@
     "link": "https://www.google.com/search?q=BRGoyal%20Infrastructure%20wins%20Rs%2028961%20crore%20NHAI%20LOA%20%20Multibagg%20AI",
     "type": "highways",
     "fetchedAt": "2026-12-18T12:00:23+00:00",
+    "ageDays": 9
+  },
+  {
+    "title": "Bengal mine, hit by blast, went to arm of firm that faced a temporary ban - The Indian Express",
+    "desc": "Bengal mine, hit by blast, went to arm of firm that faced a temporary ban    The Indian Express",
+    "src": "CIL",
+    "time": "9d ago",
+    "link": "https://www.google.com/search?q=Bengal%20mine%20hit%20by%20blast%20went%20to%20arm%20of%20firm%20that%20faced%20a%20temporary%20ban%20%20The%20Indian%20Expres",
+    "type": "mining",
+    "fetchedAt": "2026-12-18T22:59:22+00:00",
     "ageDays": 9
   },
   {
@@ -388,115 +498,5 @@
     "type": "mining",
     "fetchedAt": "2026-12-14T10:25:46+00:00",
     "ageDays": 13
-  },
-  {
-    "title": "NMDC Recruitment 2026, Notifications, Eligibility & Dates - PW",
-    "desc": "NMDC Recruitment 2026, Notifications, Eligibility & Dates    PW",
-    "src": "NMDC",
-    "time": "13d ago",
-    "link": "https://www.google.com/search?q=NMDC%20Recruitment%202026%20Notifications%20Eligibility%20%20Dates%20%20PW",
-    "type": "mining",
-    "fetchedAt": "2026-12-14T08:00:00+00:00",
-    "ageDays": 13
-  },
-  {
-    "title": "India Mining Truck Market Size, Growth & Forecast 2035 - IMARC Group",
-    "desc": "India Mining Truck Market Size, Growth & Forecast 2035    IMARC Group",
-    "src": "Iron Ore",
-    "time": "13d ago",
-    "link": "https://www.google.com/search?q=India%20Mining%20Truck%20Market%20Size%20Growth%20%20Forecast%202035%20%20IMARC%20Group",
-    "type": "mining",
-    "fetchedAt": "2026-12-14T08:00:00+00:00",
-    "ageDays": 13
-  },
-  {
-    "title": "2 metro tunnel stocks. One has a Rs 43,837 cr order book. The other trades at 7.9x earnings - The Financial Express",
-    "desc": "2 metro tunnel stocks. One has a Rs 43,837 cr order book. The other trades at 7.9x earnings    The Financial Express",
-    "src": "Metro",
-    "time": "15d ago",
-    "link": "https://www.google.com/search?q=2%20metro%20tunnel%20stocks%20One%20has%20a%20Rs%2043837%20cr%20order%20book%20The%20other%20trades%20at%2079x%20earnings%20%20T",
-    "type": "metro",
-    "fetchedAt": "2026-12-12T08:00:00+00:00",
-    "ageDays": 15
-  },
-  {
-    "title": "L&T Construction Gets Rs 2,048-Crore Job Orders - NDTV Profit",
-    "desc": "L&T Construction Gets Rs 2,048-Crore Job Orders    NDTV Profit",
-    "src": "L&T",
-    "time": "15d ago",
-    "link": "https://www.google.com/search?q=LT%20Construction%20Gets%20Rs%202048Crore%20Job%20Orders%20%20NDTV%20Profit",
-    "type": "corporate",
-    "fetchedAt": "2026-12-11T19:43:35+00:00",
-    "ageDays": 15
-  },
-  {
-    "title": "Highway Infrastructure secures ₹108.08 crore AUDA toll contract, order book rises to ₹1,518.67 crore - ET Infra",
-    "desc": "Highway Infrastructure secures ₹108.08 crore AUDA toll contract, order book rises to ₹1,518.67 crore    ET Infra",
-    "src": "Highway EPC",
-    "time": "15d ago",
-    "link": "https://www.google.com/search?q=Highway%20Infrastructure%20secures%2010808%20crore%20AUDA%20toll%20contract%20order%20book%20rises%20to%20151867%20c",
-    "type": "highways",
-    "fetchedAt": "2026-12-12T08:00:00+00:00",
-    "ageDays": 15
-  },
-  {
-    "title": "Stock Market: This Smallcap Stock Gets Rs 133-Crore NHAI Order. Do You Own? - NDTV",
-    "desc": "Stock Market: This Smallcap Stock Gets Rs 133-Crore NHAI Order. Do You Own?    NDTV",
-    "src": "NHAI",
-    "time": "17d ago",
-    "link": "https://www.google.com/search?q=Stock%20Market%20This%20Smallcap%20Stock%20Gets%20Rs%20133Crore%20NHAI%20Order%20Do%20You%20Own%20%20NDTV",
-    "type": "highways",
-    "fetchedAt": "2026-12-10T08:00:00+00:00",
-    "ageDays": 17
-  },
-  {
-    "title": "Nuravi Group Secures Namchik East Coal Block, Expanding Its Presence In India’s Coal Sector - ANI News",
-    "desc": "Nuravi Group Secures Namchik East Coal Block, Expanding Its Presence In India’s Coal Sector    ANI News",
-    "src": "Coal Block",
-    "time": "19d ago",
-    "link": "https://www.google.com/search?q=Nuravi%20Group%20Secures%20Namchik%20East%20Coal%20Block%20Expanding%20Its%20Presence%20In%20Indias%20Coal%20Sector",
-    "type": "mining",
-    "fetchedAt": "2026-12-08T08:00:00+00:00",
-    "ageDays": 19
-  },
-  {
-    "title": "L&T secures two major residential projects worth ₹1,000 to ₹2,000 crore in Mumbai Metropolitan Region - The Economic Times",
-    "desc": "L&T secures two major residential projects worth ₹1,000 to ₹2,000 crore in Mumbai Metropolitan Region    The Economic Times",
-    "src": "L&T",
-    "time": "19d ago",
-    "link": "https://www.google.com/search?q=LT%20secures%20two%20major%20residential%20projects%20worth%201000%20to%202000%20crore%20in%20Mumbai%20Metropolitan",
-    "type": "corporate",
-    "fetchedAt": "2026-12-08T08:00:00+00:00",
-    "ageDays": 19
-  },
-  {
-    "title": "‘The first one matters so much’: India strives to complete first high speed line as Japanese partnership evolves - Railway Gazette International",
-    "desc": "‘The first one matters so much’: India strives to complete first high speed line as Japanese partnership evolves    Railway Gazette International",
-    "src": "IR",
-    "time": "22d ago",
-    "link": "https://www.google.com/search?q=The%20first%20one%20matters%20so%20much%20India%20strives%20to%20complete%20first%20high%20speed%20line%20as%20Japanese",
-    "type": "railways",
-    "fetchedAt": "2026-12-05T08:00:00+00:00",
-    "ageDays": 22
-  },
-  {
-    "title": "Charlapalli station to be upgraded as satellite railway terminal - Projects Today",
-    "desc": "Charlapalli station to be upgraded as satellite railway terminal    Projects Today",
-    "src": "IR",
-    "time": "25d ago",
-    "link": "https://www.google.com/search?q=Charlapalli%20station%20to%20be%20upgraded%20as%20satellite%20railway%20terminal%20%20Projects%20Today",
-    "type": "railways",
-    "fetchedAt": "2026-12-02T10:53:32+00:00",
-    "ageDays": 25
-  },
-  {
-    "title": "L&T wins up to ₹15,000 crore order from GRSE for two Indian Navy corvettes - ET Infra",
-    "desc": "L&T wins up to ₹15,000 crore order from GRSE for two Indian Navy corvettes    ET Infra",
-    "src": "L&T",
-    "time": "25d ago",
-    "link": "https://www.google.com/search?q=LT%20wins%20up%20to%2015000%20crore%20order%20from%20GRSE%20for%20two%20Indian%20Navy%20corvettes%20%20ET%20Infra",
-    "type": "corporate",
-    "fetchedAt": "2026-12-02T08:00:00+00:00",
-    "ageDays": 25
   }
 ]
